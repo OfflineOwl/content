@@ -28,7 +28,7 @@ Some areas use matching evacuation levels (Level 1 "Be Ready," Level 2 "Be Set,"
 
 Learn the terms your area uses, and find out your evacuation zone.
 
-No order yet and not sure whether to leave? OfflineOwl's Stay or Go tool walks through the decision step by step. If officials tell you to go, go.
+No order yet and not sure whether to leave? Offline Owl's Stay or Go tool walks through the decision step by step. If officials tell you to go, go.
 
 ### Fire Weather Alerts (US National Weather Service)
 

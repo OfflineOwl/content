@@ -43,7 +43,7 @@ During emergencies, stress makes it hard to think. A written plan:
 
 ### Assess Your Specific Risks
 
-OfflineOwl's Know Your Risks tool walks through this step: tick what is true of your home, and it lists the hazards to plan for first. Then check the details for your own address:
+Offline Owl's Know Your Risks tool walks through this step: tick what is true of your home, and it lists the hazards to plan for first. Then check the details for your own address:
 
 1. **Research local history:** what disasters have happened in your area?
 2. **Check flood maps:** FEMA's Flood Map Service Center shows flood zones.

@@ -1,19 +1,19 @@
-# Contributing Resources to OfflineOwl
+# Contributing Resources to Offline Owl
 
-OfflineOwl is built on community-contributed preparedness knowledge. This guide walks you through creating and sharing your own resources — from writing a survival guide to submitting an interactive tool.
+Offline Owl is built on community-contributed preparedness knowledge. This guide walks you through creating and sharing your own resources — from writing a survival guide to submitting an interactive tool.
 
 ---
 
 ## How It Works
 
-OfflineOwl resources live across two repositories:
+Offline Owl resources live across two repositories:
 
 | Repository | What Goes Here |
 |---|---|
 | **`resource/`** (this repo) | The actual content files — markdown, HTML, PDFs, etc. |
 | **`registry/`** | A JSON metadata file for each resource (title, category, tags, etc.) |
 
-When you contribute, you submit a PR to **both** repos: one with your content files, one with the metadata JSON that tells OfflineOwl how to index and display it.
+When you contribute, you submit a PR to **both** repos: one with your content files, one with the metadata JSON that tells Offline Owl how to index and display it.
 
 ---
 
@@ -93,7 +93,7 @@ knot-tying-tutorial-a7x9/
 
 ### Step 4: Provide Multiple Formats (Optional)
 
-You can provide the same content in multiple formats so OfflineOwl can pick the best one for each device. If you do, add a `manifest.json`:
+You can provide the same content in multiple formats so Offline Owl can pick the best one for each device. If you do, add a `manifest.json`:
 
 ```json
 {
@@ -174,7 +174,7 @@ Create a JSON file in the `registry/` repo named `{slug}-{id}.json`:
 1. **PR #1** — to this repo (`resource/`) with your content folder
 2. **PR #2** — to the `registry/` repo with your JSON metadata file
 
-Both PRs will be reviewed together. Once merged, your resource appears in the OfflineOwl library.
+Both PRs will be reviewed together. Once merged, your resource appears in the Offline Owl library.
 
 ---
 
@@ -192,7 +192,7 @@ Both PRs will be reviewed together. Once merged, your resource appears in the Of
 | `tags` | Yes | Array of lowercase keyword tags |
 | `localContent` | Yes | Object pointing to the content files |
 | `license` | Yes | License identifier (see below) |
-| `author` | No | Creator name or "OfflineOwl Contributors" |
+| `author` | No | Creator name or "Offline Owl Contributors" |
 | `language` | Yes | ISO 639-1 code (e.g., `"en"`) |
 | `createdAt` | Yes | ISO 8601 timestamp |
 | `updatedAt` | Yes | ISO 8601 timestamp |
@@ -262,7 +262,7 @@ Both PRs will be reviewed together. Once merged, your resource appears in the Of
 
 ### Offline-First
 
-This is critical — OfflineOwl is designed for situations where there's no internet.
+This is critical — Offline Owl is designed for situations where there's no internet.
 
 - **No external links or embeds** — don't link to YouTube, external images, or CDNs
 - **No external dependencies** — no scripts loaded from URLs

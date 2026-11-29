@@ -67,7 +67,7 @@ Leave if:
 - Your home isn't sturdy enough to withstand the expected winds
 - You live high in a high-rise building, where winds are stronger and power loss can strand you without elevators
 
-No order yet and not sure whether to leave? OfflineOwl's Stay or Go tool walks through the decision step by step. If officials order your zone out, go.
+No order yet and not sure whether to leave? Offline Owl's Stay or Go tool walks through the decision step by step. If officials order your zone out, go.
 
 ### Prepare Early (Days Out)
 

@@ -10,7 +10,7 @@
 4. **Open your car's trunk** and find the spare, the jack and the wheel wrench, and the page of the owner's manual that shows the jack points.
 5. **Book a first aid and CPR class.** It is the one skill on this page you cannot learn from reading.
 
-Each skill below is the short version. Where OfflineOwl has a full guide, it is named at the end of the section.
+Each skill below is the short version. Where Offline Owl has a full guide, it is named at the end of the section.
 
 ## Get emergency help if
 

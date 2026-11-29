@@ -1,8 +1,8 @@
-# OfflineOwl Content
+# Offline Owl Content
 
-First-party content for [OfflineOwl](https://offlineowl.com) — your offline survival and preparedness companion.
+First-party content for [Offline Owl](https://offlineowl.com) — your offline survival and preparedness companion.
 
-This repository contains original guides, interactive tools, games, and media created by the OfflineOwl team and contributors.
+This repository contains original guides, interactive tools, games, and media created by the Offline Owl team and contributors.
 
 ## Structure
 
@@ -51,14 +51,14 @@ Resources can include multiple formats (e.g., MDX for interactive + PDF for prin
 
 ## How Content Is Indexed
 
-Each resource has a corresponding JSON file in the [manifest](https://github.com/offlineowl/manifest) repo that defines its metadata — title, description, category, tags, license, etc. The manifest is what the OfflineOwl app reads to display and search resources.
+Each resource has a corresponding JSON file in the [manifest](https://github.com/offlineowl/manifest) repo that defines its metadata — title, description, category, tags, license, etc. The manifest is what the Offline Owl app reads to display and search resources.
 
 ## Contributing
 
 Want to create and share your own resource? See the full guide:
 
 - **[CONTRIBUTING.md](CONTRIBUTING.md)** — step-by-step instructions for creating and submitting resources
-- **[Web Docs](https://offlineowl.com/docs/contributing)** — the same guide on the OfflineOwl website
+- **[Web Docs](https://offlineowl.com/docs/contributing)** — the same guide on the Offline Owl website
 
 ## Content Guidelines
 

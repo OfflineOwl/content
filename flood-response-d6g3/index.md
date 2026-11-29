@@ -151,7 +151,7 @@ Assume all floodwater contains sewage, animal waste, chemicals, fuel, and debris
 
 ## Practice
 
-**10-minute drill:** Find your high ground on a dry day. First, look up whether your home sits in a flood zone, and mark the nearest higher ground on a map. (If you aren't sure flooding is one of your hazards, OfflineOwl's Know Your Risks tool is a quick way to check.) Second, trace two ways to get there from home that avoid underpasses, low roads and bridges over streams. Third, walk through your home to the highest level you could wait on, and look at the attic from below without going in: does it have a way out onto the roof? If it doesn't, it is a closed attic and not part of your plan. Tell everyone in the household what you found.
+**10-minute drill:** Find your high ground on a dry day. First, look up whether your home sits in a flood zone, and mark the nearest higher ground on a map. (If you aren't sure flooding is one of your hazards, Offline Owl's Know Your Risks tool is a quick way to check.) Second, trace two ways to get there from home that avoid underpasses, low roads and bridges over streams. Third, walk through your home to the highest level you could wait on, and look at the attic from below without going in: does it have a way out onto the roof? If it doesn't, it is a closed attic and not part of your plan. Tell everyone in the household what you found.
 
 **What would you do?**
 

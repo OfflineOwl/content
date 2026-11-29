@@ -7,7 +7,7 @@
 1. **Get a practice cord.** About 6 feet (2 m) of rope as thick as a pencil, and a chair leg or broom handle to tie to. Thin, slippery string makes learning harder.
 2. **Learn three first:** the bowline (a loop), two half hitches (tie to something) and the sheet bend (join two ropes). Those three solve most problems.
 3. **Tie, load, untie.** After each knot, pull hard on it, then take it apart. A good knot holds and still comes undone.
-4. **Open Knot Camp.** OfflineOwl's Knot Camp app teaches the square knot, clove hitch, bowline, taut-line hitch and two half hitches step by step in 3D, each at the spot in a campsite where you would use it. Use it alongside this guide: words here, moving rope there.
+4. **Open Knot Camp.** Offline Owl's Knot Camp app teaches the square knot, clove hitch, bowline, taut-line hitch and two half hitches step by step in 3D, each at the spot in a campsite where you would use it. Use it alongside this guide: words here, moving rope there.
 5. **Look over the rope you own** using the inspection list below, and throw out what fails.
 
 ## What these knots are not for
