@@ -2032,7 +2032,7 @@ function mountTrainer(el, api) {
     var setsTotal = SETS
     if (!run) {
       count.textContent = 'Tap to start'
-      hint.textContent = 'Tap here, or press Space, once for each push. ' + SET_SIZE * SETS + ' pushes in all.'
+      hint.textContent = 'Tap here once for each push. ' + SET_SIZE * SETS + ' pushes in all.'
       live.textContent = ''
     } else if (run.done) {
       count.textContent = 'Done'
@@ -2134,7 +2134,7 @@ Owl.app({
       blocks: [
         {
           type: 'text',
-          body: 'Chest compressions keep blood moving to the brain until an AED or help arrives. Here you practice the pace: **100 to 120 pushes a minute**. Tap the pad, or press Space, once for each push.',
+          body: 'Chest compressions keep blood moving to the brain until an AED or help arrives. Here you practice the pace: **100 to 120 pushes a minute**. Tap the pad once for each push. On a keyboard, Space works too.',
         },
         { type: 'custom', mount: mountTrainer },
         {
