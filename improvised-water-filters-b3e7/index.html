@@ -426,6 +426,10 @@ body {
   font-weight: 700;
   margin: 0 0 2px;
 }
+/* the line above a step's picture or tool: they bring their own gap */
+.owl .owl-step-last {
+  margin-bottom: 0;
+}
 
 .owl-table-wrap {
   border: 1.5px solid var(--border-strong);
@@ -745,10 +749,49 @@ body {
   font-size: 14px;
   color: var(--muted-foreground);
 }
-.owl-option .owl-ico {
+.owl-option > .owl-ico {
   grid-row: 1 / span 2;
   grid-column: 2;
   color: var(--muted-foreground);
+}
+/* an option with a picture tile: tile, then label over detail, then the chevron */
+.owl-option.has-tile {
+  grid-template-columns: 44px 1fr auto;
+  gap: 2px 12px;
+}
+.owl-option.has-tile > .owl-ico {
+  grid-row: 1;
+  grid-column: 3;
+}
+.owl-option-text {
+  display: block;
+  grid-row: 1;
+  grid-column: 2;
+}
+.owl-option-text > span {
+  display: block;
+}
+.owl-tile {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 1.5px solid var(--border-strong);
+  border-radius: var(--r-tile);
+  background: var(--background);
+  color: var(--foreground);
+}
+.owl-tile[class*='tone-'] {
+  border-color: var(--tone);
+  color: var(--tone);
+}
+.owl-tile .owl-ico {
+  width: 26px;
+  height: 26px;
+}
+/* picture tiles make the options tall, so the help line gives up its gap */
+.owl .has-tiles > p.owl-muted {
+  margin-bottom: 0;
 }
 .owl-path {
   list-style: none;
@@ -767,6 +810,39 @@ body {
 .owl-result-title {
   font-size: clamp(24px, 6cqi, 30px);
   margin: 0 0 6px;
+}
+/* what not to do: its own red box, never one more grey line under the steps */
+.owl-dont {
+  margin-top: 14px;
+  padding: 12px 14px;
+  border: 1.5px solid var(--destructive);
+  border-radius: var(--r-control);
+  background: var(--background);
+}
+.owl .owl-dont > .owl-eyebrow {
+  margin: 0 0 6px;
+  color: var(--destructive);
+}
+.owl-dont ul {
+  display: grid;
+  gap: 8px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.owl-dont li {
+  display: grid;
+  grid-template-columns: 22px 1fr;
+  gap: 8px;
+  align-items: start;
+}
+.owl-dont .owl-ico {
+  margin-top: 3px;
+  color: var(--destructive);
+}
+/* the muted notes after it keep their distance */
+.owl .owl-dont ~ p.owl-muted {
+  margin: 12px 0 0;
 }
 
 /* ---------- checklist ---------- */
@@ -846,10 +922,10 @@ body {
 .owl-option[disabled]:hover {
   background: var(--card);
 }
-.owl-option[data-state='right'] .owl-ico {
+.owl-option[data-state='right'] > .owl-ico {
   color: var(--success);
 }
-.owl-option[data-state='wrong'] .owl-ico {
+.owl-option[data-state='wrong'] > .owl-ico {
   color: var(--destructive);
 }
 .owl-why {
@@ -1221,15 +1297,21 @@ FILTERS DO NOT REMOVE
     ok: 'Good to go',
   }
 
+  // What the page is drawing. `def` is the app definition; `live` is set by kit/owl-live.js
+  // (pictures, tools, lessons), which the build adds only to a page that uses one of them.
+  var current = { def: null, live: null }
+
   // ---------- tiny DOM helpers ----------
 
+  // A 24 x 24 line icon: one of the kit's own, or one the app lists under `icons`.
   function icon(name) {
     var svg = document.createElementNS(SVG_NS, 'svg')
     svg.setAttribute('viewBox', '0 0 24 24')
     svg.setAttribute('class', 'owl-ico')
     svg.setAttribute('aria-hidden', 'true')
     var path = document.createElementNS(SVG_NS, 'path')
-    path.setAttribute('d', ICONS[name] || '')
+    var own = current.def && current.def.icons
+    path.setAttribute('d', ICONS[name] || (own && own[name]) || '')
     svg.appendChild(path)
     return svg
   }
@@ -1394,19 +1476,67 @@ FILTERS DO NOT REMOVE
     return h('div', null, b.title && h('h3', { class: 'owl-block-title', text: b.title }), list(b.items))
   }
 
-  function steps(items) {
+  // A step is its text, then its picture, then its tool. The last two come from kit/owl-live.js.
+  function steps(items, ctx) {
+    var live = current.live
     return h(
       'ol',
       { class: 'owl-steps' },
       (items || []).map(function (item) {
         var step = typeof item === 'string' ? { body: item } : item
-        return h('li', null, h('div', null, step.title && h('p', { class: 'owl-step-title' }, rich(step.title)), paras(step.body)))
+        var text = paras(step.body)
+        var media = live && (step.picture || step.tool)
+        // the picture or tool brings its own gap, so the line above it gives up its margin
+        if (media && text.length) text[text.length - 1].className = 'owl-step-last'
+        return h(
+          'li',
+          null,
+          h(
+            'div',
+            null,
+            step.title && h('p', { class: 'owl-step-title' }, rich(step.title)),
+            text,
+            live && step.picture && live.picture(step.picture).el,
+            live && step.tool && live.tool(step.tool, ctx)
+          )
+        )
       })
     )
   }
 
-  blocks.steps = function (b) {
-    return h('div', null, b.title && h('h3', { class: 'owl-block-title', text: b.title }), steps(b.items))
+  blocks.steps = function (b, ctx) {
+    return h('div', null, b.title && h('h3', { class: 'owl-block-title', text: b.title }), steps(b.items, ctx))
+  }
+
+  // What not to do, in its own red box so it is not mistaken for one more step.
+  function dontBox(items) {
+    return h(
+      'div',
+      { class: 'owl-dont' },
+      h('p', { class: 'owl-eyebrow', text: 'Do not' }),
+      h('ul', null, items.map(function (item) { return h('li', null, icon('x'), h('span', null, rich(item))) }))
+    )
+  }
+
+  // One row of a list of choices: a label, an optional second line and, with `icon`, a picture
+  // tile on the left. `mark` replaces the chevron on the right.
+  function option(o, onclick, mark) {
+    if (!o.icon) {
+      return h(
+        'button',
+        { type: 'button', class: 'owl-option', onclick: onclick },
+        h('span', { text: o.label }),
+        mark || icon('chevron'),
+        o.detail && h('span', { class: 'owl-option-detail', text: o.detail })
+      )
+    }
+    return h(
+      'button',
+      { type: 'button', class: 'owl-option has-tile', onclick: onclick },
+      h('span', { class: 'owl-tile' + (o.tone ? ' tone-' + o.tone : ''), 'aria-hidden': 'true' }, icon(o.icon)),
+      h('span', { class: 'owl-option-text' }, h('span', { text: o.label }), o.detail && h('span', { class: 'owl-option-detail', text: o.detail })),
+      mark || icon('chevron')
+    )
   }
 
   function table(t) {
@@ -1573,12 +1703,24 @@ FILTERS DO NOT REMOVE
       if (resultId) {
         var r = b.results[resultId]
         var tone = r.tone || 'note'
+        var live = current.live
         heading = h('h3', { class: 'owl-display owl-result-title', tabindex: '-1', text: r.title })
         append(root, h(
           'div',
           { class: 'owl-callout tone-' + tone },
           h('div', { class: 'owl-callout-head', text: r.label || TONE_LABEL[tone] || 'Result' }),
-          h('div', { class: 'owl-callout-body' }, heading, paras(r.summary), r.steps && steps(r.steps), paras(r.note, 'owl-muted'), trail())
+          h(
+            'div',
+            { class: 'owl-callout-body' },
+            heading,
+            paras(r.summary),
+            live && r.picture && live.picture(r.picture).el,
+            live && r.tool && live.tool(r.tool, ctx),
+            r.steps && steps(r.steps, ctx),
+            r.dont && r.dont.length && dontBox(r.dont),
+            paras(r.note, 'owl-muted'),
+            trail()
+          )
         ))
       } else {
         var id = path.length ? next(path[path.length - 1]) : b.start
@@ -1586,18 +1728,13 @@ FILTERS DO NOT REMOVE
         heading = h('h3', { class: 'owl-question', tabindex: '-1', text: q.text })
         append(root, h(
           'div',
-          { class: 'owl-card' },
+          // picture tiles make the options taller, so the help line sits tight above them
+          { class: 'owl-card' + (q.options.some(function (o) { return o.icon }) ? ' has-tiles' : '') },
           h('p', { class: 'owl-eyebrow', text: 'Question ' + (path.length + 1) }),
           heading,
           paras(q.help, 'owl-muted'),
           h('div', { class: 'owl-options' }, q.options.map(function (o, i) {
-            return h(
-              'button',
-              { type: 'button', class: 'owl-option', onclick: function () { choose(id, i) } },
-              h('span', { text: o.label }),
-              icon('chevron'),
-              o.detail && h('span', { class: 'owl-option-detail', text: o.detail })
-            )
+            return option(o, function () { choose(id, i) })
           }))
         ))
       }
@@ -1640,11 +1777,19 @@ FILTERS DO NOT REMOVE
     return root
   }
 
+  // Move focus to a new heading and make sure it can be seen.
   function focus(el) {
     if (!el) return
     try { el.focus({ preventScroll: true }) } catch (e) { el.focus() }
     var top = el.getBoundingClientRect().top
-    if (top < 60 || top > window.innerHeight - 80) el.scrollIntoView({ block: 'center' })
+    if (window.parent !== window) {
+      // In a host's frame the page cannot scroll itself: ask the host to bring the heading in.
+      if (top < 60 || top > window.innerHeight - 80) el.scrollIntoView({ block: 'center' })
+    } else if (top < 60 || top > window.innerHeight - 120) {
+      // On its own page, put the heading just under the tab bar, so what follows it (the steps
+      // of a long result) is on screen rather than the page header above it.
+      window.scrollBy(0, top - 76)
+    }
   }
 
   // ----- checklist: grouped, persistent, with progress -----
@@ -1783,7 +1928,12 @@ FILTERS DO NOT REMOVE
 
   blocks.custom = function (b, ctx) {
     var el = h('div', { class: 'owl-custom' })
-    b.mount(el, { h: h, rich: rich, icon: icon, fmt: fmt, button: button, store: ctx.db, resized: resized })
+    var live = current.live
+    b.mount(el, {
+      h: h, rich: rich, icon: icon, fmt: fmt, button: button, store: ctx.db, resized: resized,
+      // one of the app's `pictures`, drawn and animated by the kit
+      picture: live ? function (ref) { return live.picture(ref).el } : null,
+    })
     return el
   }
 
@@ -1793,6 +1943,7 @@ FILTERS DO NOT REMOVE
     var db = makeStore(def.id)
     var mount = document.getElementById('owl-app') || document.body.appendChild(h('div', { id: 'owl-app' }))
     var ctx = { app: def, db: db }
+    current.def = def
     document.title = def.title
 
     var themeToggle = h('button', { type: 'button', class: 'owl-btn is-icon' })
@@ -1903,7 +2054,14 @@ FILTERS DO NOT REMOVE
     resized()
   }
 
-  window.Owl = { version: '1.0.0', app: app, guide: guide, h: h, rich: rich, icon: icon, fmt: fmt }
+  // `kit` is the kit's own workshop, for kit/owl-live.js and the build. Apps never touch it.
+  var kit = {
+    h: h, rich: rich, paras: paras, icon: icon, icons: ICONS, button: button, fmt: fmt,
+    blocks: blocks, callout: blocks.callout, option: option, focus: focus, resized: resized,
+    def: function () { return current.def },
+    live: function (parts) { current.live = parts },
+  }
+  window.Owl = { version: '1.1.0', app: app, guide: guide, h: h, rich: rich, icon: icon, fmt: fmt, kit: kit }
 })()
 
 </script>
