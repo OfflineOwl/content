@@ -9,7 +9,7 @@ Sit down with everyone in your household and decide:
 1. **An out-of-town contact.** Someone outside your area (ideally out of state) whom everyone checks in with. Long-distance calls and texts often get through when local lines are jammed.
 2. **Text first.** Unless you're in danger, send a text instead of calling. Texts need far less network capacity and often get through when calls fail.
 3. **Meeting places:** inside (for tornadoes), right outside your home (for fires), outside your neighborhood, and outside your town.
-4. **A wallet card** for every person with phone numbers, the out-of-town contact, and meeting places. Phones die and memories fail.
+4. **A wallet card** for every person with phone numbers, the out-of-town contact, and meeting places. Phones die and memories fail. Offline Owl's Family Plan tool lays out a card for each person.
 5. **ICE in every phone:** save at least one contact as "ICE" (In Case of Emergency).
 6. **How you'll get alerts:** make sure every phone receives Wireless Emergency Alerts, sign up for local alerts, and keep a battery or hand-crank radio.
 
@@ -65,7 +65,7 @@ FAMILY COMMUNICATION CHAIN
 2. Text family directly (group text)
 3. No reply? Text or call the out-of-town contact
 4. Leave your status: "I'm OK. At library."
-5. Check in again at agreed times
+5. Check in again at agreed times, if you set any
 ```
 
 ### Text, Don't Talk
@@ -92,10 +92,14 @@ Make a wallet-sized paper card for each person (phones die and memories fail und
 | Household members | Names, cell phones, email |
 | Out-of-town contact | Name, phones, email |
 | Local emergency contact | Name, phone |
-| Meeting places | Neighborhood, out-of-neighborhood, out-of-town (with addresses) |
+| Meeting places | Indoor, neighborhood, out-of-neighborhood, out-of-town (with addresses for the last two) |
 | Schools, childcare, workplaces | Address, emergency phone, pick-up plan |
 | Medical | Doctors, pharmacy, allergies, medications, insurance |
-| Family password | A word to verify someone is sent by the family |
+| Family password (optional) | A word to verify someone is sent by the family |
+
+The family password is an extra this guide suggests. It is not on FEMA's card. The same goes for set check-in times: FEMA's plan asks for a short text saying you are safe and where you are, with no schedule.
+
+Offline Owl's Family Plan tool makes these cards. Type in your household's details and it lays out a wallet card for each person and one household sheet, ready to copy onto paper.
 
 Also post a copy at home, such as on the refrigerator.
 
@@ -217,7 +221,7 @@ Pick safe, familiar places that everyone, including people with disabilities, ca
 ```
 1. Get to the nearest safe place
 2. Text the out-of-town contact: where you are, how you are
-3. Check in again at agreed times (for example, every 2 hours)
+3. Check in again at the times you agreed, if you set any (for example, every 2 hours)
 4. Go to the outside-the-neighborhood meeting place if you can't get home
 5. Go to the out-of-town meeting place if the area is evacuated
 6. Don't search for family in dangerous areas
@@ -303,7 +307,7 @@ Last updated: [DATE]
 ## Schools, Childcare, Work
 - [NAME] - [ADDRESS] - [EMERGENCY PHONE] - Pick-up plan: [NOTES]
 
-## Family Password: [WORD]
+## Family Password (optional): [WORD]
 
 ## Roles
 - Communications: [NAME]
@@ -338,7 +342,7 @@ Last updated: [DATE]
 
 2. *A strong earthquake hits mid-afternoon. You are at work and your partner is across town. You call five times in two minutes and nothing connects.*
 
-   **Answer:** Stop redialing. Rapid redials add to the jam, so wait 10 seconds before trying a failed call again, and switch to text: a text needs far less network capacity and may send by itself once capacity frees up. Text your partner or the family group first. If there is no reply, text the out-of-town contact where you are and how you are, and check in again at the times you agreed. If you can't get home, go to the meeting place outside your neighborhood.
+   **Answer:** Stop redialing. Rapid redials add to the jam, so wait 10 seconds before trying a failed call again, and switch to text: a text needs far less network capacity and may send by itself once capacity frees up. Text your partner or the family group first. If there is no reply, text the out-of-town contact where you are and how you are, and check in again at the times you agreed, if your family set any. If you can't get home, go to the meeting place outside your neighborhood.
 
 3. *The smoke alarm goes off at 2 a.m. Everyone reaches the mailbox, your meeting place, and then your son realizes the dog is still inside. The front door is open and the smoke doesn't look that bad.*
 
@@ -348,7 +352,7 @@ Last updated: [DATE]
 
 ## Quick Reference Card
 
-Print one for each person's wallet or backpack:
+Print one for each person's wallet or backpack. For a fuller card for each person, use Offline Owl's Family Plan tool. The last two lines are optional extras this guide adds. They are not on FEMA's card.
 
 ```
 EMERGENCY QUICK CARD
@@ -358,19 +362,23 @@ Life in danger? CALL 911.
 Out-of-town contact: ________________
 Phone: ________________
 
-Meeting place (neighborhood):
+MEETING PLACES
+Indoors, for wind storms:
 ________________
-Meeting place (outside neighborhood):
+Right outside home:
 ________________
-Meeting place (out of town):
+Outside the neighborhood:
 ________________
-
-Family password: ________________
+Out of town:
+________________
 
 TEXT, DON'T TALK: "I'm OK. At ____."
-Check in every ___ hours.
 Can't reach anyone?
 Go to the meeting place.
+
+OPTIONAL EXTRAS
+Family password: ________________
+Check in every ___ hours.
 ```
 
 ---
@@ -392,7 +400,8 @@ Go to the meeting place.
 
 - [Ready.gov: Make a Plan](https://www.ready.gov/plan)
 - [Ready.gov: Make a Plan form](https://www.ready.gov/plan-form)
-- [FEMA: Create Your Family Emergency Communication Plan (FEMA P-1094, copy hosted by the National Weather Service)](https://www.weather.gov/media/ilx/Hydro/FSAW/family-emergency-communication-plan.pdf)
+- [FEMA: Create Your Family Emergency Communication Plan](https://www.ready.gov/sites/default/files/2020-03/family-emergency-communication-planning-document.pdf)
+- [FEMA: Family Emergency Communication Plan fillable card (FEMA P-1095)](https://www.ready.gov/sites/default/files/2025-06/family-communication-plan_fillable-card.pdf)
 - [Ready.gov: Emergency Alerts](https://www.ready.gov/alerts)
 - [Ready.gov: Safety Skills (utility shutoffs)](https://www.ready.gov/safety-skills)
 - [Ready.gov: Home Fires](https://www.ready.gov/home-fires)
@@ -404,6 +413,6 @@ Go to the meeting place.
 
 ---
 
-Last reviewed: November 2026
+Last reviewed: December 2026
 
 *License: CC-BY-SA 4.0*

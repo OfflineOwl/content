@@ -6,9 +6,9 @@
 
 1. **Pick an out-of-town contact** (ideally in another state) whom everyone checks in with. It's often easier to reach someone far away than across town.
 2. **Text, don't talk.** Unless you're in danger, send a text. Texts need far less network capacity, often get through when calls fail, and may send automatically once the network frees up.
-3. **Write it down.** Every person carries a paper card with key numbers, the out-of-town contact, and meeting places.
-4. **Agree on meeting places:** in your neighborhood, outside your neighborhood, and out of town.
-5. **Set check-in times** (for example, every 2 hours, on the even hour).
+3. **Write it down.** Every person carries a paper card with key numbers, the out-of-town contact, and meeting places. Offline Owl's Family Plan tool lays out a card for each person.
+4. **Agree on four meeting places:** indoors for high-wind storms, in your neighborhood right outside your home, outside your neighborhood, and out of town.
+5. **Set check-in times** if they suit your household (for example, every 2 hours, on the even hour). These are this guide's own suggestion. FEMA's plan sets no schedule.
 6. **Have a radio:** a battery or hand-crank radio with NOAA Weather Radio to receive alerts, and optionally two-way radios for family use.
 
 **If someone's life is in danger, call 911** (or your local emergency number) first. Keep trying even if networks are busy.
@@ -45,7 +45,7 @@ Plan for each level of failure.
 **Save battery**
 - Lower screen brightness and close apps you don't need
 - Limit video and games (they also add network load)
-- **Don't leave the phone in airplane mode while waiting for alerts:** phones in airplane mode or turned off don't receive Wireless Emergency Alerts. Use airplane mode only for stretches when you've arranged a check-in time.
+- **Don't leave the phone in airplane mode while waiting for alerts.** FEMA's communication plan lists airplane mode as a way to save battery, and it does save battery. This guide is more careful because the FCC says a phone must be switched on and not in airplane mode to receive Wireless Emergency Alerts. Use airplane mode only when something else is listening for alerts, such as a weather radio that is turned on, and take the phone out of it at the times you agreed to check in.
 - Charge from a car only when the car is outside, never in a closed garage (carbon monoxide)
 
 ### Level 2: Cell Service Down, Power or Internet Available
@@ -63,7 +63,7 @@ Plan for each level of failure.
 ### Level 3: All Electronic Communication Down
 
 **Pre-arranged meeting places**
-- Neighborhood, outside your neighborhood, and out of town (see the Family Emergency Action Plan)
+- Right outside your home, outside your neighborhood, and out of town. The fourth place, indoors, is where you take cover from high winds (see the Family Emergency Action Plan guide)
 - Agree on times to check each location
 
 **Written messages**
@@ -114,12 +114,17 @@ Backup contact: _______________
 
 ### Check-In Protocol
 
+FEMA's plan says what to send: a short text that you are safe and where you are, such as "I'm OK. At library." It sets no schedule and no code words. The check-in times and status words below are this guide's own conventions. Use them if they help your household.
+
 **During an emergency:**
 - Check in every 2-4 hours at first
 - Use fixed times (for example, the top of every even hour: 8, 10, 12)
 - Text the OAC: **where you are, how you are, what you plan to do**
 
-**Status words (for texts):**
+**Status words (optional, for texts):**
+
+These only work if everyone who reads the text knows them, the OAC included. If in doubt, write it out in plain words.
+
 - "Green" = safe, no help needed
 - "Yellow" = safe, minor problems
 - "Red" = need help, not life-threatening
@@ -135,6 +140,8 @@ On two-way radio, use plain language instead of codes (see below).
 
 ### Family Password and Duress Word
 
+Both are optional extras that this guide suggests. Neither is in FEMA's plan, which handles pick-up a simpler way: tell your children who could pick them up in an emergency.
+
 A family password helps you:
 - Verify someone's identity over the phone
 - Confirm that a person picking up your children was sent by you
@@ -142,7 +149,7 @@ A family password helps you:
 **Password guidelines:**
 - Easy to remember, hard to guess
 - Not used anywhere else
-- Known to every family member and to schools' authorized pick-up people
+- Known to every family member and to the people you have authorized to pick up your children
 - Changed every year, or right after it's been used
 
 **Duress word (optional):**
@@ -296,18 +303,17 @@ Next message/check-in: ___
 **If separated:**
 1. Text family members (group text)
 2. No answer? Text or call the OAC
-3. Leave a note at home
-4. Go to the neighborhood meeting place
-5. Wait the agreed time
-6. Go to the outside-the-neighborhood meeting place
-7. Keep updating the OAC
+3. Had to leave the house? Meet at the neighborhood meeting place right outside it, and leave a note at home if it is safe to
+4. Can't get home, or can't stay near it? Go to the outside-the-neighborhood meeting place
+5. Can't reach either one, or your community is told to evacuate? Go to the out-of-town meeting place
+6. Keep updating the OAC
 
 ### At Work or School
 
 **Before an emergency:**
 - Learn your workplace's emergency plan
 - Sign up for your children's school alerts
-- Tell schools who may pick up your children, and share the family password with them
+- Tell schools who may pick up your children, and tell your children too. If you use a family password, give it to those people
 - Give schools your OAC's contact information
 
 **During an emergency:**
@@ -356,9 +362,9 @@ Next message/check-in: ___
 
 - [ ] Written communication plan
 - [ ] OAC contact information (several copies)
-- [ ] Radio channels and check-in times
+- [ ] Radio channels, and check-in times if you set them
 - [ ] Meeting places with addresses
-- [ ] Family password
+- [ ] Family password, if you use one
 - [ ] Paper contact lists
 
 ---
@@ -386,21 +392,21 @@ Practice every few months, and review the plan at least once a year:
 
 ## Practice
 
-**10-minute drill:** Text the out-of-town contact. Pick a time, and have every person in the household send the contact a check-in text in the plan's format: where you are, how you are, what you plan to do. Start it with the word "Drill" so nobody worries, for example: "Drill. Green. Home. Staying put." Ask the contact to reply to each person. Then have everyone write the contact's number from memory and check it against their paper card. Fix what you find: a wrong number, a missing card, someone who isn't sure how to send a text.
+**10-minute drill:** Text the out-of-town contact. Pick a time, and have every person in the household send the contact a check-in text: where you are, how you are, what you plan to do. Start it with the word "Drill" so nobody worries, for example: "Drill. I'm OK. At home. Staying put." If your family uses this guide's status words, send those instead: "Drill. Green. Home. Staying put." Ask the contact to reply to each person. Then have everyone write the contact's number from memory and check it against their paper card. Fix what you find: a wrong number, a missing card, someone who isn't sure how to send a text.
 
 **What would you do?**
 
 1. *A severe storm is moving through after dark and calls aren't connecting. Your phone is at 30 percent, so you switch it to airplane mode to save the battery until morning.*
 
-   **Answer:** Take it out of airplane mode. A phone that is off or in airplane mode doesn't receive Wireless Emergency Alerts, and tonight is when you need them. Save the battery other ways: lower the screen brightness, close apps you don't need, and skip video and games. Airplane mode is only for stretches when you have arranged a check-in time and aren't waiting on alerts.
+   **Answer:** Take it out of airplane mode. FEMA's plan lists airplane mode as a battery saver, and it is one. But the FCC says a phone must be switched on and not in airplane mode to receive Wireless Emergency Alerts, and tonight is when you need them. Save the battery other ways: lower the screen brightness, close apps you don't need, and skip video and games. Airplane mode is for when something else is listening for alerts, such as a weather radio that is turned on.
 
 2. *Your son has fallen from a ladder and isn't responding. The network is jammed. Your first thought is to text "Black" to the family group so that someone comes.*
 
-   **Answer:** Call 911 first, and keep trying even if the network is busy. "Black" means a life-threatening emergency, and the rule attached to it is to call 911 first and text the family second. A status word tells your family what is happening; it doesn't send help.
+   **Answer:** Call 911 first, and keep trying even if the network is busy. In this guide's status words, "Black" means a life-threatening emergency, and the rule attached to it is to call 911 first and text the family second. A status word tells your family what is happening; it doesn't send help.
 
 3. *After an earthquake, phones and internet are down across town. Your partner was at work and you have heard nothing for three hours. You are about to get in the car and drive around looking.*
 
-   **Answer:** Follow the plan, because it is the only thing that tells each of you where the other will be. Leave a note at home in the agreed spot, go to the neighborhood meeting place, and wait the agreed time. If nobody comes, move on to the meeting place outside your neighborhood. Keep trying a text to the out-of-town contact as you go, since a text may send once the network frees up.
+   **Answer:** Follow the plan, because it is the only thing that tells each of you where the other will be. Your partner will try to get home, and will go to the meeting place outside your neighborhood only if that is not possible. So stay at home if it is safe, or at the neighborhood meeting place right outside it if it is not. If you can't stay near home either, leave a note in the agreed spot and go to the meeting place outside your neighborhood. Keep trying a text to the out-of-town contact, since a text may send once the network frees up.
 
 ---
 
@@ -416,8 +422,8 @@ When phones work:
 2. Keep messages short
 3. Text the out-of-town contact
    your status
-4. Keep the phone ON for
-   emergency alerts
+4. Keep the phone ON and out of
+   airplane mode for alerts
 
 When phones don't work:
 1. Try a landline
@@ -426,18 +432,19 @@ When phones don't work:
 3. Listen to NOAA Weather Radio / AM-FM
 4. Go to the meeting places; leave notes
 
-Check-in times: Every ___ hours at ___
+Check-in times (optional):
+  Every ___ hours at ___
 Primary radio channel: ___
 Backup channel: ___
 Out-of-town contact: _______________
 
-Status words (texts):
+Status words (optional, texts):
 Green = Safe, no help needed
 Yellow = Safe, minor issues
 Red = Need non-emergency help
 Black = Life-threatening: CALL 911
 
-Family password: ___________
+Family password (optional): _______
 Distress: 3 whistle blasts / 3 flashes
 ```
 
@@ -445,10 +452,11 @@ Distress: 3 whistle blasts / 3 flashes
 
 ## Sources
 
-- [FEMA: Create Your Family Emergency Communication Plan (FEMA P-1094, copy hosted by the National Weather Service)](https://www.weather.gov/media/ilx/Hydro/FSAW/family-emergency-communication-plan.pdf)
+- [FEMA: Create Your Family Emergency Communication Plan](https://www.ready.gov/sites/default/files/2020-03/family-emergency-communication-planning-document.pdf)
 - [Ready.gov: Make a Plan](https://www.ready.gov/plan)
 - [Ready.gov: Emergency Alerts](https://www.ready.gov/alerts)
 - [National Weather Service: Wireless Emergency Alerts](https://www.weather.gov/wrn/wea)
+- [FCC: Wireless Emergency Alerts consumer guide (switched on, not in airplane mode)](https://www.fcc.gov/consumers/guides/wireless-emergency-alerts)
 - [FEMA Fact Sheet: Wireless Emergency Alerts](https://www.ready.gov/sites/default/files/2020-08/wea-fact-sheet.pdf)
 - [National Weather Service: NOAA Weather Radio](https://www.weather.gov/nwr/)
 - [eCFR: 47 CFR Part 95 Subpart B, Family Radio Service](https://www.ecfr.gov/current/title-47/chapter-I/subchapter-D/part-95/subpart-B)
@@ -461,6 +469,6 @@ Distress: 3 whistle blasts / 3 flashes
 
 ---
 
-Last reviewed: November 2026
+Last reviewed: December 2026
 
 *License: CC-BY-SA 4.0*
