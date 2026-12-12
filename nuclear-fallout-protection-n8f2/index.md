@@ -71,12 +71,12 @@ Use a battery or hand-crank radio, phone alerts, or TV, and follow official inst
 
 Fallout settles on the ground and on roofs, and its radiation passes through walls. The more concrete, brick, or earth and the more distance between you and the outside, the safer you are.
 
-The **Protection Factor (PF)** shows how much a spot cuts your dose. PF 10 means you get one-tenth of the dose you would get outside. FEMA counts **PF 10 or more** as adequate shelter. Values below are from FEMA's nuclear detonation planning guidance (Figure 24).
+The **Protection Factor (PF)** shows how much a spot cuts your dose. PF 10 means you get one-tenth of the dose you would get outside. FEMA counts **PF 10 or more** as adequate shelter. The building values below are from FEMA's nuclear detonation planning guidance (Figure 24).
 
 | Where you are | About PF |
 |---------------|----------|
 | Outside | 1 |
-| Car | Very low |
+| Car | Not adequate |
 | 1-story wood-frame house, main floor | 2-3 |
 | 2-story brick-veneer house, main floor | 3 |
 | 3-story brick/concrete building, middle floor | 7 |
@@ -84,12 +84,12 @@ The **Protection Factor (PF)** shows how much a spot cuts your dose. PF 10 means
 | Large office/apartment building, top or ground floor | about 10 |
 | 2-story brick-veneer house, basement | 20 |
 | 5-story brick/concrete building, middle floor | 20 |
+| Large office/apartment building, center of the middle floors | 30-100 |
 | 3-story brick/concrete building, basement | 50 |
-| Large office/apartment building, center of the middle floors | 50-100 |
 | 5-story brick/concrete building, basement | 100-200 |
-| Large office/apartment building, underground | 200 |
+| Large office/apartment building, underground | 200 (20 next to the vehicle ramp) |
 
-A **car** gives very little protection and is not an adequate shelter.
+A **car** has no dense material to shield you. FEMA's figure gives it no number and its guidance says vehicles are not adequate shelter.
 
 **If your shelter is poor** (a car, or a wood house with no basement) and a much better building is within about 15 minutes, FEMA's planning guidance says to move there early, within roughly the first 30 minutes after the explosion, then stay put. If no better shelter is close, stay where you are, in the most central spot.
 
@@ -106,6 +106,8 @@ Fallout is most dangerous right after it arrives. It gives off over half of its 
 | 2 days (49 hours) | about 1% |
 | 2 weeks | about 0.1% |
 
+The rule is stated in the federal Planning Guidance for Response to a Nuclear Detonation (2nd edition, 2010) and by HHS REMM. FEMA's current 3rd edition does not name the rule; its decay chart shows the same drop, to 10% at 7 hours and 1% at 48 hours.
+
 This is an estimate. Real levels depend on the weapon, the weather, and where fallout lands. Only officials with radiation meters can tell you an area is safe. Lower levels later on may make it safer to leave, not necessarily safe to stay outside.
 
 ---
@@ -115,10 +117,9 @@ This is an estimate. Real levels depend on the weapon, the weather, and where fa
 Leave shelter early only for an immediate danger (fire, gas leak, collapse, a medical emergency) or when officials tell you to.
 
 1. Spend as little time outside as possible
-2. Cover your skin and hair; cover your nose and mouth with a mask or cloth
-3. Don't touch or pick up things outside
-4. Before going back in, take off your outer layer of clothing and shoes, bag them, and wash
-5. Wipe sealed containers you bring in with a damp cloth
+2. Cover your nose and mouth with a mask, cloth, or towel
+3. Before going back in, take off your outer layer of clothing and shoes, bag them, and wash
+4. Wipe sealed containers you bring in with a damp cloth
 
 ---
 
@@ -143,8 +144,10 @@ Do this as soon as you get inside, before joining others. **Tap water is fine fo
 
 ## Potassium Iodide (KI)
 
+**KI will not help after a nuclear explosion.** Fallout is made up of hundreds of types of radioactive material, and its main danger is radiation that reaches you from outside your body. Radioactive iodine, the one thing KI blocks, is a small part of it. **Do not leave shelter to look for KI:** going out could expose you to dangerous levels of radiation.
+
 - Take KI **only** if public health or emergency officials (or your doctor) tell you to.
-- KI protects **only the thyroid**, and only from radioactive iodine. It does not protect the rest of your body or from other radioactive materials. Getting inside protects you far more.
+- KI protects **only the thyroid**, and only from radioactive iodine. It does not protect the rest of your body or from other radioactive materials. It is not a general protection against radiation. Getting inside and staying inside protects you far more.
 - Infants, children, and pregnant or breastfeeding women benefit most. Adults over 40 should take it only when officials recommend it.
 - **Never take more than directed.** Too much can cause severe illness or death.
 - Table salt and iodine-rich foods are **not** substitutes.
@@ -156,10 +159,13 @@ Do this as soon as you get inside, before joining others. **Tap water is fine fo
 | Food or water | Safe to use? |
 |---------------|--------------|
 | Food and drinks that were inside the building | Yes |
-| Bottled water and sealed drinks | Yes |
+| Bottled water and sealed drinks | Yes. These are the best water to drink |
+| Water in the toilet tank (not the bowl) and in the water heater | Yes |
 | Sealed containers that were outside | Yes, after wiping with a damp cloth (bag the cloth) |
-| Tap water | Fine for washing; for drinking, follow official instructions |
+| Tap water | Fine for washing. Drink it only when you have none of the water above, until officials say it is safe |
 | Garden produce, or food or water left uncovered outside | No, not until officials say it's safe |
+
+**Stay hydrated.** Bottled water and sealed drinks are best. Water in the toilet tank (not the bowl) and in the water heater is also safe. If you have none of those, drink tap water rather than go without. **Boiling tap water does not remove radioactive material.**
 
 Never ration drinking water unless officials tell you to.
 
@@ -253,7 +259,15 @@ GET INSIDE. STAY INSIDE. STAY TUNED.
 [ ] STAY INSIDE at least 24 hours
 [ ] LISTEN to the radio for
     official instructions
-[ ] KI only if officials say so
+[ ] WATER: bottled or sealed is
+    best. Toilet tank (NOT bowl)
+    and water heater are safe.
+    None left? Drink tap water.
+    Boiling does NOT remove
+    radioactive material.
+[ ] KI does NOT help with fallout.
+    Don't go out for it. Take it
+    only if officials say so.
 
 REMEMBER
 TIME: less time near fallout
@@ -280,14 +294,19 @@ CALL 911: serious injuries, burns,
 - [CDC: How to Self-Decontaminate after a Radiation Emergency](https://www.cdc.gov/radiation-emergencies/prevention/self-decontaminate.html)
 - [CDC: Decontamination for Yourself and Others](https://www.cdc.gov/radiation-emergencies/infographic/decontamination.html)
 - [CDC: Potassium Iodide (KI)](https://www.cdc.gov/radiation-emergencies/treatment/potassium-iodide.html)
+- [FDA: Frequently Asked Questions on Potassium Iodide (KI)](https://www.fda.gov/drugs/bioterrorism-and-drug-preparedness/frequently-asked-questions-potassium-iodide-ki)
+- [CDC: Food, Drinking Water, and Medicine Safety in a Radiation Emergency](https://www.cdc.gov/radiation-emergencies/safety/food-drinking-water-medicine-safety.html)
+- [Ready.gov: Nuclear Detonation Safety: Food, Drinking Water and Medicine](https://www.ready.gov/sites/default/files/2023-01/ready-gov_nuclear-detonation-safety_flyer1.pdf)
+- [Ready.gov: Water (not rationing drinking water)](https://www.ready.gov/water)
 - [CDC: Acute Radiation Syndrome](https://www.cdc.gov/radiation-emergencies/signs-symptoms/acute-radiation-syndrome.html)
-- [FEMA: Planning Guidance for Response to a Nuclear Detonation, 3rd ed. (2022)](https://www.fema.gov/sites/default/files/documents/fema_nuc-detonation-planning-guide.pdf)
-- [HHS REMM: Nuclear Detonation](https://remm.hhs.gov/nuclearexplosion.htm)
+- [FEMA: Planning Guidance for Response to a Nuclear Detonation, 3rd ed. (2022): protection factors (Figure 24) and decay chart (Figure 14)](https://www.fema.gov/sites/default/files/documents/fema_nuc-detonation-planning-guide.pdf)
+- [Planning Guidance for Response to a Nuclear Detonation, 2nd ed. (2010): the 7-10 rule](https://remm.hhs.gov/PlanningGuidanceNuclearDetonation.pdf)
+- [HHS REMM: Nuclear Detonation (fallout decay)](https://remm.hhs.gov/nuclearexplosion.htm)
 
 *This is general preparedness information. Follow official guidance during any actual emergency.*
 
 ---
 
-Last reviewed: November 2026
+Last reviewed: December 2026
 
 *License: CC-BY-SA 4.0*

@@ -20,7 +20,7 @@
 
 **TIME:** less time near radioactive material means a lower dose.
 - Get inside quickly and stay there.
-- Fallout loses strength fast: roughly 90% of its radiation is gone 7 hours after an explosion, and 99% after about 2 days.
+- Fallout loses strength fast: compared with 1 hour after an explosion, its radiation level is down by roughly 90% at 7 hours and 99% after about 2 days.
 
 **DISTANCE:** more distance means a lower dose.
 - For a single source, such as a dropped radioactive object, doubling your distance cuts the dose to about one-quarter.
@@ -58,15 +58,15 @@
 - Single-story wood-frame houses without a basement
 - Rooms by windows or outside walls
 
-**Protection factor (PF)** means how much a spot cuts your dose. PF 10 means one-tenth of the dose outside. FEMA counts PF 10 or more as adequate. Examples from FEMA planning guidance:
+**Protection factor (PF)** means how much a spot cuts your dose. PF 10 means one-tenth of the dose outside. FEMA counts PF 10 or more as adequate. Examples from FEMA planning guidance (Figure 24):
 
 | Location | About PF |
 |----------|----------|
 | Wood-frame house, main floor | 2-3 |
 | Wood-frame house, basement | 10 |
 | Brick-veneer house, basement | 20 |
-| Center of middle floors, large office or apartment building | 50-100 |
-| Underground levels of a large building | 200 |
+| Center of middle floors, large office or apartment building | 30-100 |
+| Underground levels of a large building | 200 (20 next to the vehicle ramp) |
 
 **You don't need to seal the room with plastic for radiation.** Buildings don't have to be airtight to protect against fallout; mass and distance do the work. (Sealed, above-ground rooms are for chemical releases. See the Sealing a Room guide.)
 
@@ -111,6 +111,15 @@ Tap water is fine for washing even if officials say not to drink it.
 - Protects **only the thyroid**. It does not protect other parts of the body.
 - Does **not** protect against other radioactive materials or fallout on the ground.
 - Works best taken within 24 hours before or up to 4 hours after exposure. One dose protects for about 24 hours; officials will say if more doses are needed.
+- The FDA calls KI "not a general radioprotective agent."
+
+### Where It Helps and Where It Does Not
+
+- **Nuclear power plant accident:** this is where KI can help. Radioactive iodine is most common in power plant incidents, and officials may tell people nearby to take KI.
+- **Nuclear explosion:** KI will not help. Fallout is made up of hundreds of types of radioactive material, and its main danger is radiation that reaches you from outside your body. Radioactive iodine is a small part of it. Do not leave shelter to look for KI: going out could expose you to dangerous levels of radiation.
+- **Dirty bomb:** KI would probably not help. There is no way to know at the time of the explosion whether radioactive iodine was used.
+
+In every case, take KI only if officials or a doctor tell you to.
 
 ### Who Should Take It
 
@@ -146,6 +155,7 @@ Skin redness or burns may show up within hours or days later. People often feel 
 - **Pets:** bring them inside. If they were outside, brush their coat, then wash them with shampoo or soap and water. Wash your hands afterward.
 - **People with disabilities or medical needs:** keep medications, glasses, hearing aids, and spare batteries for medical devices with you in the shelter spot.
 - **Food and water:** anything that was inside is safe. Wipe sealed containers from outside with a damp cloth. Don't eat garden produce or uncovered food from outside until officials say it's safe.
+- **Drinking water:** stay hydrated. Bottled water and sealed drinks are best. Water in the toilet tank (not the bowl) and in the water heater is also safe. If you have none of those, drink tap water rather than go without. Boiling tap water does not remove radioactive material.
 
 ---
 
@@ -201,8 +211,16 @@ STAY SHELTERED:
 - At least 24 hours
 - Follow official instructions
 
+WATER: bottled or sealed is best.
+Toilet tank (NOT bowl) and water
+heater are safe. None left? Tap.
+Boiling does NOT remove
+radioactive material.
+
 KI: ONLY if officials say so.
-Thyroid only.
+Thyroid only. Can help after a
+power plant accident. Does NOT
+help after a nuclear explosion.
 ```
 
 ---
@@ -215,6 +233,10 @@ Thyroid only.
 - [CDC: How to Self-Decontaminate after a Radiation Emergency](https://www.cdc.gov/radiation-emergencies/prevention/self-decontaminate.html)
 - [CDC: Decontamination for Yourself and Others (radiation)](https://www.cdc.gov/radiation-emergencies/infographic/decontamination.html)
 - [CDC: Potassium Iodide (KI)](https://www.cdc.gov/radiation-emergencies/treatment/potassium-iodide.html)
+- [FDA: Frequently Asked Questions on Potassium Iodide (KI)](https://www.fda.gov/drugs/bioterrorism-and-drug-preparedness/frequently-asked-questions-potassium-iodide-ki)
+- [CDC: Dirty Bombs: Frequently Asked Questions](https://www.cdc.gov/radiation-emergencies/about/dirty-bombs-faq.html)
+- [CDC: Food, Drinking Water, and Medicine Safety in a Radiation Emergency](https://www.cdc.gov/radiation-emergencies/safety/food-drinking-water-medicine-safety.html)
+- [Ready.gov: Nuclear Detonation Safety: Food, Drinking Water and Medicine](https://www.ready.gov/sites/default/files/2023-01/ready-gov_nuclear-detonation-safety_flyer1.pdf)
 - [CDC: Acute Radiation Syndrome](https://www.cdc.gov/radiation-emergencies/signs-symptoms/acute-radiation-syndrome.html)
 - [FEMA: Planning Guidance for Response to a Nuclear Detonation, 3rd ed. (2022)](https://www.fema.gov/sites/default/files/documents/fema_nuc-detonation-planning-guide.pdf)
 - [HHS REMM: Nuclear Detonation](https://remm.hhs.gov/nuclearexplosion.htm)
@@ -224,6 +246,6 @@ Thyroid only.
 
 ---
 
-Last reviewed: November 2026
+Last reviewed: December 2026
 
 *License: CC-BY-SA 4.0*
