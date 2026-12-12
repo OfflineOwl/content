@@ -14,6 +14,10 @@ If someone may have HYPOTHERMIA (shivering, exhaustion, confusion, fumbling hand
 6. Don't put a confused or drowsy person in a warm shower or bath.
 7. No breathing or pulse? Start CPR and keep going while they are warmed, until they respond or help takes over.
 
+![A person lying on their back seen from above, with the head, neck, chest and groin marked, and a "don't" sign on an arm and on a leg](warm-the-center.svg)
+
+**1** Head and neck. **2** Chest. **3** Groin. Warm these first, with an electric blanket or skin-to-skin contact under loose, dry layers. **4** Don't put heat on the arms and legs, and don't rub or massage them.
+
 If someone may have FROSTBITE (white or grayish-yellow skin, skin that feels unusually firm or waxy, numbness):
 
 1. Check for hypothermia first. It is more serious and needs emergency care.
@@ -112,6 +116,10 @@ Hypothermia can happen even at temperatures above 40°F (4°C) if a person is we
 
 7. GET MEDICAL CARE as soon as possible, even if they seem to recover.
 
+![A person lying on an insulating pad, wrapped in a thick dry layer with a thin waterproof layer over it and a hood around the head, cut away to show the layers](hypothermia-wrap.svg)
+
+If you can't move them indoors (step 2), cut away to show the layers: **1** Something that insulates them from the ground. **2** The head and neck covered. **3** A dry insulating layer, such as blankets or a sleeping bag. **4** A wind- and waterproof layer on the outside: a plastic sheet, tarp, or foil blanket.
+
 IF THEY ARE UNCONSCIOUS OR HAVE NO PULSE OR BREATHING:
 
 - Handle them very gently and get emergency help immediately.
@@ -163,6 +171,10 @@ Because the skin goes numb, people often don't notice frostbite until someone el
 
 9. AFTER REWARMING, protect the area with loose, dry, bulky dressings, and keep it from refreezing.
 
+![Fingers with frostbite on the tips held in a basin of warm water, a clock showing twenty to thirty minutes, and a radiator crossed out](rewarm-frostbite.svg)
+
+**1** Warm, not hot, water: about 99 to 104°F (37 to 40°C), comfortable on your wrist. **2** Usually 20 to 30 minutes. **3** No direct heat: no heating pad, heat lamp, hot water bottle, hair dryer, stove, fireplace, or radiator. Numb skin burns easily.
+
 Rewarming is often painful (thawing skin can feel like it's burning), and the skin may swell and blister. Get it checked by a medical professional.
 
 ---
@@ -184,6 +196,10 @@ DRESS IN LAYERS:
 3. Outer layer: blocks wind and water.
 
 Loose layers trap warm air. Take a layer off before you start to sweat, and put it back on when you stop.
+
+![Three layers of clothing over the skin, cut through and stepped back: a thin base layer with sweat moving out through it, a thick middle layer full of air pockets, and an outer shell with wind blowing over it and rain sitting on it](dress-in-layers.svg)
+
+**1** Base layer: wicks moisture away from your skin. Wool or synthetic, not cotton. **2** Middle layer: insulates with the warm air trapped in it. Fleece, wool, or down. **3** Outer layer: blocks wind and water.
 
 COVER EXPOSED SKIN:
 

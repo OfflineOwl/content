@@ -34,6 +34,10 @@
 
 NOT SURE what the danger is? Go to an interior room, close up, turn on the radio, and move once officials say what it is.
 
+![Two houses cut through from the side. Left: a gas lying low outside and filling the basement, which is crossed out, and a person in a sealed interior room upstairs. Right: fallout on the roof and the ground, the upstairs crossed out, and a person in the basement](opposite-rooms.svg)
+
+**1** Chemical release: go up, to an interior room above ground, and seal it. Not the basement: many toxic gases sink and collect there. **2** Radiation: go down, to the basement or the center of the building. Not upstairs near the roof, where fallout settles.
+
 4. ACCOUNT FOR EVERYONE. Text family members who aren't home. Don't go out to get them; schools and workplaces have their own shelter plans.
 5. STAY TUNED. Battery or hand-crank radio, phone alerts, TV.
 6. STAY INSIDE until officials give the all-clear or tell you to evacuate.
@@ -73,6 +77,10 @@ SEAL IT:
 6. No plastic? Use towels, sheets, clothing, wax paper, or foil.
 7. If gas or vapor may have gotten inside, take shallow breaths through a cloth or towel.
 8. Don't eat or drink anything that may be contaminated.
+
+![The inside wall of a sealed room: plastic sheeting taped over a window, a vent and the door, a wet towel in the gap under the door, and tape over an outlet](seal-the-room.svg)
+
+**1** Plastic sheeting taped over the windows, vents, and the door: the corners first, then all edges. **2** Wet towels in the gap under the door. **3** Tape over outlets, switch plates, and other gaps.
 
 HOW LONG:
 

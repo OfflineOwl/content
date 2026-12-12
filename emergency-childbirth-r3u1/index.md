@@ -14,6 +14,10 @@
 8. There's no rush to cut the cord. Wait at least 1 minute, and if help is on the way, leave the cord for them.
 9. Note the time of birth.
 
+![A mother half-sitting, propped up on pillows, with her newborn lying on her chest under a blanket and a hat on the baby's head](skin-to-skin.svg)
+
+**1** The baby skin-to-skin on her chest. **2** A dry blanket over both of them. **3** The baby's head covered.
+
 ---
 
 ## Call 911 Immediately / Tell the Dispatcher If
@@ -107,6 +111,10 @@ Tell the dispatcher right away. Then:
 5. Keep giving breaths until the baby breathes or cries, or help arrives. For a newborn, breathing for the baby is the most important step.
 6. If the baby still shows no signs of life (no breathing, no movement, limp) after you've given breaths that make the chest rise, the dispatcher may tell you to start chest compressions. Follow their instructions.
 
+![A newborn lying on its back on a flat surface with a small folded cloth under its shoulders and its face pointing straight up. Below, two close-ups crossed out: the head tipped back, and the head tucked forward onto the chest](newborn-head-position.svg)
+
+**1** A small folded cloth under the shoulders. **2** The head neutral, face straight up: the "sniffing" position. **3** Not tipped back. **4** Not tucked forward.
+
 ---
 
 ## The Umbilical Cord
@@ -123,6 +131,10 @@ IF YOU HAVE TO CUT THE CORD (help is many hours or days away):
 - Cut between the ties with scissors or a blade that has been boiled.
 - Check the baby's end often for bleeding. If it oozes, add another tie between the skin and the first tie.
 - Keep the stump clean and dry.
+
+![A newborn lying on its back with the cord rising from the belly, tied tightly in two places, and a dashed line between the two ties](cord-ties.svg)
+
+**1** One tie about 2 cm (1 inch) from the baby's belly. **2** The other about 5 cm (2 inches) from the belly. **3** Cut between the ties, with scissors or a blade that has been boiled.
 
 ---
 
@@ -151,6 +163,10 @@ PROLAPSED CORD (cord comes out before the baby):
 - Call 911 immediately.
 - Don't push the cord back or handle it more than you must.
 - Help her get on her knees with her chest down on the floor and hips in the air (knee-chest position), or lie on her left side with a pillow under her left hip. This takes pressure off the cord.
+
+![A woman in the knee-chest position: kneeling, her chest down on the floor and her hips up in the air, her head resting on her arm](knee-chest.svg)
+
+**1** On her knees. **2** Chest down on the floor. **3** Hips in the air.
 
 BABY COMING BOTTOM OR FEET FIRST (breech):
 

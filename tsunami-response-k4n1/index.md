@@ -12,6 +12,10 @@ If you're near the coast and you **feel a strong or long earthquake**, see the *
 4. **Get out of the tsunami hazard zone.** If you don't know where it ends, go to ground at least 100 feet (30 m) above sea level or at least 1 mile (1.6 km) inland. If you can't get that far, go as high and as far inland as you can.
 5. **Stay there until local officials say it's safe.** Tsunamis are a series of waves, the first is often not the largest, and the danger can last for hours or days.
 
+![Two coasts cut through from the side, sea on the left: on one a person walks up a hill to ground well above sea level, on the other a person walks a long way inland over flat ground](high-ground.svg)
+
+If you don't know where the hazard zone ends, go on foot to ground **1** at least 100 feet (30 m) above sea level, **2** or at least 1 mile (1.6 km) inland. If you can't get that far, go as high and as far inland as you can. The two drawings are not to scale.
+
 ## Natural Warning Signs
 
 Any one of these is reason enough to leave the shore right away:
@@ -21,6 +25,10 @@ Any one of these is reason enough to leave the shore right away:
 - **A loud roar from the ocean**, like a train or an airplane.
 
 A drained beach is not something to explore. The water can come back within minutes, faster than you can run.
+
+![A beach cut through from the side: the sea has drained far back below its usual line, leaving the sea floor, rocks and fish bare, and a person walking away uphill](ocean-draining.svg)
+
+**1** Where the water usually comes to. **2** The ocean has suddenly drained away, exposing the sea floor, reefs and fish. Don't go out onto it: the water can come back within minutes. **3** Leave the shore right away, for high ground or inland.
 
 ## Official Alerts
 

@@ -12,6 +12,14 @@
 4. **Cannot get it back in? Keep it wet.** Put it in a small container of milk, or in the person's saliva (have them spit into a cup). An older child or adult can hold it inside the cheek, taking care not to swallow it. Do not store it in tap water and never let it dry out.
 5. **Get to a dentist or emergency room immediately,** within 30 minutes if you can. Go even if more time has passed: teeth have been saved after an hour or more out of the mouth.
 
+![A knocked-out front tooth pinched by its crown between a thumb and finger, with its root crossed out](hold-by-crown.svg)
+
+**1** The crown, the white part you chew with: hold the tooth here. **2** The root: do not touch it.
+
+![Putting a knocked-out front tooth back. Left: the tooth under the gap with its root up, lined up with the teeth on either side, pushed up into the socket by a finger on its edge. Right: the tooth back in place, with a gauze pad bitten between the upper and lower teeth](replant-tooth.svg)
+
+**1** Line it up with the neighboring teeth: the dashed line runs along their biting edges. **2** Push it in gently. **3** Have the person bite softly on gauze or a clean cloth to hold it.
+
 **If it is a baby tooth: do not put it back.** Pressing it in can damage the adult tooth growing underneath. Control the bleeding with gauze and call a dentist.
 
 ## Get emergency help if

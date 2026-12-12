@@ -12,6 +12,10 @@ If flooding is happening or a **Flash Flood Warning** is issued for your area:
 4. **Trapped in a building?** Go to the highest level. Don't climb into a closed attic, where rising water can trap you. Go onto the roof only if you must. Call 911 (or your local emergency number), stay on the line until someone answers, and signal for help.
 5. **Trapped in a car in moving water?** Stay inside. If water rises inside the car, get onto the roof and call for help.
 
+![A car stopped before floodwater that covers a dip in the road, the road under the water washed out, and an arrow turning the car around](turn-around.svg)
+
+**1** Water over the road: you can't tell how deep it is, **2** or whether the road underneath is gone. **3** Never drive through it. Turn around and find another way.
+
 ## Know the Alerts (US National Weather Service)
 
 | Alert | What it means | What to do |
@@ -30,6 +34,10 @@ Outside the US, follow your national weather service's alerts. The safety advice
 - **6 inches** of fast-moving water can knock an adult off their feet, and can reach the bottom of most cars, causing loss of control and stalling.
 - **12 inches** of rushing water can carry away most cars.
 - **2 feet** of rushing water can carry away SUVs and pickup trucks. Some NWS guidance says as little as 18 inches can carry away large vehicles.
+
+![An adult, a car and an SUV seen from the front on one scale, each standing in fast-moving water: 6 inches deep around the adult, 12 inches around the car and 2 feet around the SUV](moving-water.svg)
+
+**1** 6 inches of fast-moving water can knock an adult off their feet. **2** 12 inches of rushing water can carry away most cars. **3** 2 feet of rushing water can carry away SUVs and pickup trucks. All three are drawn to the same scale.
 
 Over half of flood-related drownings happen when a vehicle is driven into hazardous floodwater. Water often hides a road that has washed out underneath, and it's especially hard to judge depth at night. Even shallow standing water can drown a small child.
 
@@ -99,6 +107,10 @@ Over half of flood-related drownings happen when a vehicle is driven into hazard
 3. Go onto the roof only if water keeps rising and there's no other option.
 4. Call 911 (or your local emergency number) with your exact location and stay on the line until someone answers. Signal from a window or roof with a bright cloth or flashlight.
 5. Don't try to swim to safety through floodwater.
+
+![A two-story house cut through, floodwater filling the ground floor, a person on the upper floor, the closed attic above struck out, and an outlined person on the roof](trapped-in-building.svg)
+
+**1** Go to the highest floor. **2** Don't go into a closed attic, where rising water can trap you. **3** Go onto the roof only if water keeps rising and there's no other option.
 
 ### Camping or Hiking
 

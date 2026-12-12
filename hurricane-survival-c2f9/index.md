@@ -12,6 +12,10 @@ If a hurricane is approaching:
 4. **Never walk or drive through floodwater.** Turn Around, Don't Drown.
 5. **After the storm, run generators outdoors only**, at least 20 feet from windows, doors, and vents, and **stay away from downed power lines**.
 
+![A two-story house cut through, floodwater outside: a person sitting in a small room in the middle of the ground floor, an arrow up to the second floor, and the closed attic crossed out](where-to-shelter.svg)
+
+**1** A small interior room on the lowest floor that won't flood, away from windows. **2** If water rises inside, move to a higher floor. **3** Never into a closed attic, where you could be trapped.
+
 ## Know the Alerts (US National Hurricane Center)
 
 | Alert | What it means |
@@ -126,6 +130,10 @@ From 2013 to 2023, nearly as many people in the US died from causes after a hurr
 - Use battery-powered or battery-backup CO alarms.
 - **If you feel dizzy, sick, weak, or get a headache while a generator or fuel-burning device is running, get to fresh air immediately and call 911.** People who are asleep or have been drinking can die before they notice symptoms.
 - See the Generator Safety guide.
+
+![A house with an attached garage: a generator inside the open garage is crossed out, and a generator outdoors stands at least twenty feet from the house](generator-outside.svg)
+
+**1** Outdoors only, at least 20 feet from windows, doors, and vents. **2** Never in a garage, even with the door open. Never in a home, basement, carport, or shed either.
 
 ### Electrocution
 

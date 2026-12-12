@@ -13,6 +13,10 @@ If ash is falling or forecast for your area:
 5. PROTECT WATER, PETS, AND VEHICLES. If you collect rainwater from the roof, disconnect the downpipe from the tank now. Bring pets in. Put vehicles under cover or a tarp.
 6. LISTEN to local officials by radio. Keep phone lines free for emergencies.
 
+![A house with its front cut away while ash falls outside: a damp towel along the bottom of the door, a shut window with taped edges, an air conditioner switched off, and the gutter's downpipe swung away from a rainwater tank](close-up.svg)
+
+**1** Damp towels along door thresholds. **2** Doors and windows shut, drafty windows taped. **3** Heat pumps, air conditioners and fans that pull in outside air turned off. **4** If you collect rainwater from the roof, the downpipe disconnected from the tank.
+
 EVACUATE IF TOLD TO. Sheltering in place is for ashfall. Near the volcano there are faster killers, including hot flows and volcanic mudflows (lahars) that follow river valleys. If officials order you out, go.
 
 ---
@@ -36,7 +40,7 @@ HEALTH: For most people the effects are short-term: a runny nose, sore throat, d
 
 WEIGHT: Ash is rock. It is much heavier than people expect, and wet ash is up to twice as dense as dry.
 
-DARKNESS AND ROADS: Heavy ashfall can turn day into night. As little as 1 mm (1/32 inch) hides road markings and makes pavement slippery, wet or dry.
+DARKNESS AND ROADS: Heavy ashfall can turn day into night. As little as 1 mm (about 1/25 inch) hides road markings and makes pavement slippery, wet or dry.
 
 MACHINES AND POWER: Ash clogs air filters, scratches glass and paint, and wears out engines and brakes. Wet ash shorts out electrical equipment, so power cuts are common.
 
@@ -64,6 +68,10 @@ FIT MATTERS AS MUCH AS THE FILTER:
 - Cover the mask with both hands and breathe out sharply. If you feel air at the edges, adjust and try again.
 - Beards break the seal. So can glasses or goggle frames: check the seal again after you put them on.
 - Tying a layer of cloth over a mask can improve the fit. Don't make it so tight that breathing is hard.
+
+![A head from the side wearing an N95 mask over the nose and mouth, one strap around the head above the ear and one below it, and the nose clip along the mask's top edge](mask-fit.svg)
+
+**1** Top strap above the ears. **2** Bottom strap below them. **3** Press the nose clip to the shape of your nose with both hands. Don't pinch it.
 
 WHO NEEDS EXTRA CARE:
 
@@ -116,6 +124,10 @@ WHAT TO DO:
 - Sweep with a broom, from the top down, away from gutters. Step where the roof is supported and avoid skylights.
 - NEVER hose or soak ash on a roof. The water adds weight and the ash sets into a hard crust.
 - Wind and rain remove small amounts. Whatever is still there after about a week should come off, because ash corrodes roofing.
+
+![A house with ash on its gently pitched roof, a ladder leaning on the roof edge, tied off there and reaching about a meter above it, and a person standing on the ground nearby](roof-ladder.svg)
+
+Only if you can do it safely: the ash has stopped, it is daylight and the pitch is gentle. **1** The ladder is tied off **2** and reaches about 1 meter (3 feet) above the roof edge. **3** Someone nearby can call for help.
 
 ---
 

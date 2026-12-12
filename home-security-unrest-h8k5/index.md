@@ -13,6 +13,10 @@ If a disturbance is close to your home:
 5. **Leave if staying feels unsafe and a route away from the trouble is open.** Go early, calmly, and away from the crowd. Nothing in the house is worth a person.
 6. **Text your household and your out-of-town contact** to say where you are and what you plan to do.
 
+![A home seen from above with the street along the bottom: the street-facing front room crossed out, the household together in a back room, and a bag by the back door with an arrow leading out, away from the street](where-to-wait.svg)
+
+Seen from above, with the street along the bottom. Each disc is a person; the solid one is you. **1** Keep everyone away from windows and street-facing rooms. **2** Wait together in a room away from the street. **3** Keys, phone, charger, medications, IDs and an overnight bag by the exit that faces away from the trouble. If you leave, go that way, away from the crowd.
+
 ## Get emergency help if
 
 Call 911 (or your local emergency number: 112 in the EU, 999 in the UK, 000 in Australia) if:
@@ -54,6 +58,10 @@ Staying inside is the right first move in most cases. Local emergency agencies s
 - **Keep everyone together,** dressed, with shoes on. Charge phones and power banks while the power is on.
 - **In an apartment building,** stay out of the lobby and off the balconies, do not let people you don't know into the building, and follow the building management's emergency plan.
 - **Keep two exits usable.** If you move furniture against the front door, make sure it can be shifted in seconds and that a second way out stays clear.
+
+![Two people sitting on the floor with their knees up, their heads below a dashed line level with the window sill, and the blinds closed](below-window-level.svg)
+
+**1** Blinds and curtains closed. **2** Window level: sit below it.
 
 ## Fire is the danger that makes you leave
 

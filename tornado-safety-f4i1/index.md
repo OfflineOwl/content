@@ -12,6 +12,10 @@ If a **Tornado Warning** is issued for your area, or you see or hear a tornado c
 4. **In a mobile home, vehicle, or outdoors?** Get to the nearest sturdy building or storm shelter if you can reach it before the tornado does. Never shelter under an overpass.
 5. **Stay in shelter until the warning expires** or officials say the danger has passed. Keep monitoring a weather radio, phone alerts, or local media.
 
+![A house cut through, with a basement: a person crouched in the basement, another crouched in a small room in the middle of the ground floor, and a window crossed out](where-to-shelter.svg)
+
+**1** Best: a basement, storm cellar, or safe room. **2** No basement: a small windowless interior room on the lowest floor, such as a bathroom, closet, or inner hallway. **3** Stay away from windows, doors, and outside walls.
+
 ## Know the Alerts (US National Weather Service)
 
 | Alert | What it means | What to do |
@@ -97,6 +101,10 @@ There's no safe option in a vehicle, only less dangerous ones. If a warning is i
    - Or, if you can safely get to an area **noticeably lower than the roadway**, such as a deep ditch, get out and lie flat there, covering your head with your arms.
 4. **Never shelter under a highway overpass or bridge.** Overpasses offer no extra protection, have proved deadly in tornadoes, and stopped cars create dangerous traffic jams.
 
+![A car pulled over on a road, and beside the road a deep ditch well below the road's level, with a person lying flat and face down in it, an arm over the head](low-spot.svg)
+
+The dashed line is the level of the road. **1** A spot noticeably lower than the roadway, such as a deep ditch. **2** Lie flat there, face down, and cover your head and neck with your arms.
+
 ### Outdoors With No Shelter
 
 There's no perfect option outdoors. Choose based on what's closest:
@@ -114,6 +122,10 @@ There's no perfect option outdoors. Choose based on what's closest:
 - **Helmets:** a bike, sports, or hard-hat helmet may add protection for your head. There's no research proving they work in tornadoes, so never delay getting to shelter to find one. Keep helmets in your shelter spot so they're ready.
 - **Put on sturdy shoes** if they're within reach, so you can walk safely through debris afterward.
 - **Keep children with you** under the padding.
+
+![A person crouched face down on the floor with an arm over the head and neck, and a mattress pulled over their back](protect-yourself.svg)
+
+**1** Get low: kneel or crouch face down on the floor. **2** Cover your head and neck with your arms. **3** Pull a mattress, sleeping bags, or thick blankets over your body.
 
 ## After the Tornado
 

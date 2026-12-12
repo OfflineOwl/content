@@ -47,6 +47,10 @@ Conditions up to 100 feet from your home (up to 200 feet on slopes) affect wheth
 
 ## Defensible Space (Home Ignition Zone)
 
+![A house on the left with the ground beside it measured into three zones out to 100 feet: gravel right next to the house, then one tree, then trees standing closer together farther out](defensible-space.svg)
+
+Measured out from the house. **1** Zone 0, 0 to 5 feet: nothing that can burn, such as gravel instead of mulch. **2** Zone 1, 5 to 30 feet: lean, clean, and green, with tree canopies at least 10 feet from the house. **3** Zone 2, 30 to 100 feet: reduced fuel. The trees are spaced as NFPA recommends: at least 18 feet between crowns in Zone 1, 12 feet from 30 to 60 feet out, and 6 feet from 60 to 100 feet.
+
 ### Zone 0: 0 to 5 feet (Ember-Resistant Zone)
 
 The most important zone. The goal is nothing that can burn next to the house.
@@ -194,6 +198,10 @@ In the US, check AirNow.gov or a local air quality report. If you can't check, u
 - Children 2 and older can wear respirators, but approved respirators don't come in sizes that fit young children.
 - Respirators make breathing harder and can add to heat stress. **If you have heart or lung problems or are pregnant, ask a doctor** before using one.
 - Reducing time in smoke is still the best protection.
+
+![Two heads in profile: one wearing a cup-shaped respirator held by two straps around the head, the other wearing a flat mask with ear loops, crossed out](respirator-fit.svg)
+
+**1** A NIOSH-approved N95 or P100 respirator, sealed tightly to your face. **2** Two straps that go around your head. **3** Surgical masks, one-strap dust masks, and masks with ear loops won't protect your lungs from smoke.
 
 ### When to Get Medical Help
 

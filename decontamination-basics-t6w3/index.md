@@ -13,6 +13,10 @@
 7. **Put on clean clothes** that were stored away from the contamination.
 8. **Get help:** call **911** or **Poison Control (1-800-222-1222, US)** if you have symptoms, can't get the chemical off, or swallowed it.
 
+![Three steps from left to right: a person holding a coat specked with contamination away from the body, a tied plastic bag inside a second bag, and the person in a shower with an arrow from head to toe](clothes-bag-wash.svg)
+
+**1** Take off your clothes, starting with the outer layer. **2** Put them in a plastic bag, close it, and put that in a second bag. **3** Wash with lukewarm water and mild soap, head to toe, for at least 2-3 minutes.
+
 **Call 911 right away** for trouble breathing, chest tightness, seizures, collapse, or burns.
 
 **If a chemical was swallowed:** don't make yourself throw up and don't drink anything else. Call Poison Control or 911.
@@ -47,6 +51,10 @@ Don't wait to find out what the chemical is. Start right away.
 - Remove jewelry, watches, and contact lenses
 - This removes about 80-90% of the contamination
 
+![Left: a person in a pullover top specked with contamination, scissors cutting it up the front. Right: the top being pulled up over the head, crossed out](cut-it-off.svg)
+
+**1** Cut off anything that goes over your head. **2** Don't pull it over your head. If you can't cut it, hold your breath and close your eyes while you pull it off.
+
 **2. Bag it**
 - Plastic bag, closed, inside a second plastic bag
 - Keep it away from people and pets
@@ -79,7 +87,7 @@ Don't wait to find out what the chemical is. Start right away.
 - Cut off clothing that goes over your head
 - Wash 2-3 minutes with lukewarm water and mild soap; don't scrub
 - Flush eyes 10-15 minutes if they burn or your vision is blurry
-- Glasses: soak them in household bleach, then rinse and dry before wearing
+- Glasses: wash them with soap and water, then put them back on
 - Call Poison Control or 911 if you have symptoms; you may need a medical check even if you feel OK
 
 ### Biological
@@ -246,6 +254,7 @@ Poison Control (US): 1-800-222-1222
 - [CDC: About Getting Chemicals Off Your Body](https://www.cdc.gov/chemical-emergencies/response/get-chemical-off-body.html)
 - [CDC: What to Do in a Chemical Emergency](https://www.cdc.gov/chemical-emergencies/response/index.html)
 - [CDC: Sarin fact sheet](https://www.cdc.gov/chemical-emergencies/chemical-fact-sheets/sarin.html)
+- [CDC: Ricin fact sheet (washing eyeglasses)](https://www.cdc.gov/chemical-emergencies/chemical-fact-sheets/ricin.html)
 - [CDC: How to Self-Decontaminate after a Radiation Emergency](https://www.cdc.gov/radiation-emergencies/prevention/self-decontaminate.html)
 - [CDC: Decontamination for Yourself and Others (radiation)](https://www.cdc.gov/radiation-emergencies/infographic/decontamination.html)
 - [Ready.gov: Chemicals and Hazardous Materials Incidents](https://www.ready.gov/hazmat)

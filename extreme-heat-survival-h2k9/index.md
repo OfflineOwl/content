@@ -12,6 +12,10 @@
 4. **If you can't immerse them,** use a cold shower or hose, soak sheets or towels in ice water and cover them, or wet their skin and fan them. Add ice packs to the neck, armpits, and groin.
 5. **Don't give them anything to drink**, and don't give aspirin or acetaminophen (Tylenol). If they're unconscious but breathing, lay them on their side. If they stop breathing, start CPR.
 
+![A person lying back in a tub of water up to the neck, a helper kneeling beside the tub with a hand under the back of their head, and a clock showing fifteen minutes](cool-in-water.svg)
+
+**1** Their body in cool or cold water from the neck down: a tub, kiddie pool, or tarp filled with water. **2** Support their head above the water, and stay with them. **3** About 15 minutes, or until they're alert again.
+
 **Heat exhaustion** (heavy sweating; cold, pale, clammy skin; fast, weak pulse; nausea; dizziness; weakness): move to a cool place, loosen clothes, apply cool wet cloths or take a cool bath, and sip water. **Get medical help right away if they vomit, get worse, become confused, or don't improve within 1 hour.**
 
 ## Heat Exhaustion vs. Heat Stroke
@@ -42,6 +46,10 @@ This guide doesn't replace first aid training or professional medical care.
 4. **Stay with them** and keep cooling until help arrives.
 5. **Don't give them anything to drink.** Don't give fever medicines such as aspirin or acetaminophen; they don't help with heat stroke.
 6. **If they're unconscious and breathing,** place them on their side. If they're not breathing normally, start CPR.
+
+![A person lying on their back seen from above with water drops on the skin, a fan blowing air over them, and ice packs at the neck, both armpits and the groin](cool-without-immersion.svg)
+
+If you can't immerse them: **1** Wet their skin, or cover them with sheets or towels soaked in ice water. A cold shower or hose works too. **2** Fan them. **3** Add ice packs at the neck, armpits, and groin. Ice packs on the armpits and groin alone cool too slowly to rely on by themselves.
 
 ### Heat Exhaustion
 

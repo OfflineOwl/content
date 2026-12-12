@@ -2,7 +2,7 @@
   "id": "n8f2",
   "title": "Nuclear Fallout Protection",
   "description": "What to do in the first minutes and days after a nuclear explosion: get inside, where to shelter, decontamination, and when it is safe to leave.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "formats": {
     "md": {
       "file": "index.md",

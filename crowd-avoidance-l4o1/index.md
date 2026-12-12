@@ -11,7 +11,15 @@ If the crowd around you is getting tight:
 3. **Stay on your feet.** Plant them firmly. Don't bend down for a phone, a bag or a shoe.
 4. **Don't push back against the flow.** Move with it and keep your balance.
 5. **When the movement eases, work your way diagonally toward the edge,** a few steps at a time.
-6. **If you fall, get up at once.** If you can't, curl into a ball and protect your head until you can.
+6. **If you fall, get up at once.** If you can't, curl into a ball until you can.
+
+![You from the side in a packed crowd, squeezed between the people in front and behind, with your forearms up in front of your chest like a boxer and your feet apart](boxer-stance.svg)
+
+The arrows are the crowd pressing in. **1** Arms up in front of your chest, like a boxer: your forearms take the squeeze instead of your ribs and keep a little room for your lungs. **2** Feet apart and planted firmly, so you stay on your feet.
+
+![A crowd seen from above moving up the page, with short arrows leading from you diagonally forward and to the side toward the crowd's edge, and an arrow straight back crossed out](diagonal-to-edge.svg)
+
+Seen from above: each disc is a person, and the solid one is you. **1** The way the crowd is moving: go with it. **2** When the movement eases, work your way diagonally toward the edge, a few steps at a time. **3** Don't push straight back against the flow.
 
 ## Get emergency help if
 
@@ -77,7 +85,7 @@ The steps at the top of this guide come from the CDC's advice for travelers and 
 - **Move diagonally in the lulls.** Crowd pressure comes in waves. In the gaps between them, slide sideways and forward toward the edge, not straight against the stream.
 - **Stay away from walls, fences, barriers and pillars.** People pinned against something solid have nowhere to give. Several stadium disasters, Hillsborough among them, happened against fences and walls.
 - **Look up.** A ledge, a fence you can climb, a doorway or a raised platform can be a way out that nobody else is using.
-- **If you fall and can't get up, curl into a ball** with your arms around your head, and get up the moment there is space.
+- **If you fall and can't get up, curl into a ball**, and get up the moment there is space.
 
 Once you are out, keep going until you are in open space. Then check yourself and the people with you, and send help back by telling staff or police exactly where the crush is.
 
@@ -157,7 +165,7 @@ CAUGHT IN A CRUSH
 5. Away from walls and fences
 6. Save your breath
 7. Fall: get up fast, or curl up
-   and cover your head
+   into a ball
 
 BEFORE ANY EVENT
 - Find 2 exits on arrival

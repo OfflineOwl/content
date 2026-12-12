@@ -12,6 +12,14 @@ When the shaking starts:
 4. **Stay put until the shaking stops.** Don't run outside or to another room.
 5. **When it stops:** check for injuries, expect aftershocks, and get out if the building is damaged. **If you're near the coast and the shaking was strong or long, walk to high ground or inland as soon as you can stand** (tsunami risk).
 
+![A person on their knees under a sturdy table, one arm curled over their head and neck, the other hand holding a table leg](drop-cover-hold-on.svg)
+
+**1** Drop onto your hands and knees. **2** Cover your head and neck with one arm and hand, under a sturdy table or desk if one is close. **3** Hold on to the table with one hand, ready to move with it.
+
+![With no table close, a person down low next to an interior wall, bent over, both arms over their head and neck, away from a window whose glass is breaking](no-table-nearby.svg)
+
+**1** No table close: crawl next to an interior wall. **2** Stay low, bent over to protect your vital organs, and hold your head and neck with both arms and hands. **3** Stay away from windows.
+
 ## Two Dangerous Myths
 
 **Don't stand in a doorway.** This is out-of-date advice. Doorways are no stronger than any other part of a house, they don't protect you from falling or flying objects, and they won't be a safe space in the rare case of a collapse. You're safer under a sturdy table.
@@ -29,6 +37,10 @@ When the shaking starts:
 ### In Bed
 
 Stay there. Lie face down and cover your head and neck with a pillow. Getting up in the dark, over broken glass, causes more injuries than staying in bed.
+
+![A person lying face down in bed, holding a pillow over their head and neck, with broken glass on the floor beside the bed](in-bed.svg)
+
+**1** Stay in bed, face down. **2** A pillow over your head and neck. **3** Broken glass on the floor: getting up in the dark over it causes more injuries than staying in bed.
 
 ### Wheelchair, Walker, or Cane Users: Lock, Cover, Hold On
 

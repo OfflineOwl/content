@@ -8,14 +8,18 @@ If you hear gunfire, or an attacker is in or right outside the building:
 
 1. RUN if there is a safe way out. Leave your belongings. Go even if others won't. Keep your hands empty and visible.
 2. CAN'T GET OUT? LOCK DOWN.
-  - Get into the nearest room with a door that locks.
-  - LOCKS: lock the door, then block it with heavy furniture.
-  - LIGHTS: off. Close blinds and cover door windows.
-  - OUT OF SIGHT: away from the door and windows, low, behind something solid.
+   - Get into the nearest room with a door that locks.
+   - LOCKS: lock the door, then block it with heavy furniture.
+   - LIGHTS: off. Close blinds and cover door windows.
+   - OUT OF SIGHT: away from the door and windows, low, behind something solid.
 3. GO SILENT. Phone on silent with vibration off (not powered down). No talking. Turn off radios, TVs, and screens.
 4. CALL OR TEXT 911 when you can do it without being heard. Say WHERE you are first.
 5. DO NOT OPEN THE DOOR for a voice. Wait for police to unlock it or for 911 to confirm who is outside.
 6. FIGHT only as a last resort, when your life is in immediate danger and you can neither run nor hide.
+
+![A room seen from above: a desk pushed against the locked door, blinds closed on the windows, dashed lines showing what can be seen through the door, and people crouched behind a cabinet in the corner at the far end of the door's wall](lockdown-room.svg)
+
+Seen from above, door at the bottom. Each disc is a person; the solid one is you. **1** Lock the door, then block it with heavy furniture. **2** What can be seen through a window in the door: cover the window, and stay out of its view. **3** Blinds closed. **4** Where to be: low, behind something solid, out of sight of the door and away from the windows.
 
 ---
 
@@ -124,6 +128,10 @@ The first officers are there to stop the attacker. They will go past injured peo
 - Don't stop to ask them questions on your way out. Leave in the direction they came from.
 - Medical teams follow behind the first officers.
 - Expect to be kept at an assembly point until police have identified and spoken to witnesses. Don't leave until they say you may.
+
+![A person standing with both hands raised and open, fingers spread, and a bag and a phone put down on the floor beside them](hands-visible.svg)
+
+**1** Put down anything in your hands: phones, bags, jackets. **2** Raise your hands, spread your fingers, and keep your hands visible.
 
 ---
 
@@ -274,48 +282,45 @@ PETS AT HOME:
 
 ```
 ATTACKER IN OR NEAR THE BUILDING:
-RUN
-- Safe way out? Go now. Leave things.
-  Hands visible.
-HIDE  - LOCKS: lock and block the door
-        LIGHTS: off, blinds closed
-        OUT OF SIGHT: low, away from door
-    and windows
-        SILENT: phone muted, vibration off
-FIGHT - Last resort only, life in
-immediate danger.
+RUN    Safe way out? Go now. Leave
+       things. Hands visible.
+HIDE   LOCKS: lock and block the door
+       LIGHTS: off, blinds closed
+       OUT OF SIGHT: low, away from
+       door and windows
+       SILENT: phone muted, vibration off
+FIGHT  Last resort only, when your
+       life is in immediate danger.
 
 911: Location first. Attackers,
 description, weapons, injured.
-Can't talk: leave the line open, or text
-911 where available.
+Can't talk: leave the line open, or
+text 911 where available.
 
-DON'T OPEN THE DOOR for a voice. Police
-unlock it, or 911
-confirms.
+DON'T OPEN THE DOOR for a voice.
+Police unlock it, or 911 confirms.
 
-POLICE ARRIVE: Drop everything. Hands up,
-fingers spread.
-Don't run at them. Do what they say.
+POLICE ARRIVE: Drop everything.
+Hands up, fingers spread. Don't run
+at them. Do what they say.
 
 WORDS:
-LOCKDOWN = threat inside. Locks, lights,
-out of sight.
-SECURE
-= threat outside. Get inside, lock outside
-doors.
-SHELTER = weather or chemical. Different
-rules.
+LOCKDOWN = threat inside.
+  Locks, lights, out of sight.
+SECURE = threat outside.
+  Get inside, lock outside doors.
+SHELTER = weather or chemical.
+  Different rules.
 
-PARENTS: Don't go to the school. Don't
-call your child.
-Wait for the school's message. Bring ID to
+PARENTS: Don't go to the school.
+Don't call your child. Wait for the
+school's message. Bring ID to
 reunification.
 
 BLEEDING: Press hard, don't let go.
 
-US CRISIS LINES: 988, or 1-800-985-5990
-(call or text)
+US CRISIS LINES: 988, or
+1-800-985-5990 (call or text)
 ```
 
 ---

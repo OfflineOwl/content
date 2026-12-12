@@ -13,6 +13,14 @@ If you hear a rumble that keeps growing, trees cracking, or boulders knocking to
 5. **Once you are safe, call 911** (or your local emergency number) and warn neighbors below and beside you.
 6. **Stay away.** Slides often come in pulses. The first surge may not be the last.
 
+![A valley cut across, a debris flow of mud, boulders and a tree trunk filling the channel at the bottom, and a person climbing the valley side away from it](out-of-the-path.svg)
+
+**1** The flow, coming down the channel. **2** Get out of its path: move to the side, away from the channel. **3** Then up onto the nearest high ground. Never run down the valley ahead of it.
+
+![A two-story house at the foot of a slope, cut through, a slide piling against its uphill wall, and a person upstairs on the far side](indoors-go-up.svg)
+
+**1** The slope, with the slide coming down it. Indoors with no time to leave, go up: **2** to the top floor, **3** on the side of the building facing away from the slope. Don't run outside into a slide that is already hitting the building.
+
 ## Get emergency help if
 
 Call 911 or your local emergency number when:
@@ -96,6 +104,10 @@ Any of these means move now.
 - Broken underground water, sewer, or septic lines
 - Ground bulging at the bottom of a slope
 - Small slides, or fresh rock and soil tumbling down
+
+![A hillside cut through from the side: a crack in the ground at the top, a tree and a utility pole leaning downhill, water seeping out of the slope, and a bulge at its foot](slow-slide-signs.svg)
+
+**1** New cracks in the ground. **2** Trees and utility poles tilting; the dashed lines show straight up. **3** Water seeping where it never did before. **4** Ground bulging at the bottom of a slope.
 
 Report these and get the slope assessed. If they are getting worse quickly, leave.
 

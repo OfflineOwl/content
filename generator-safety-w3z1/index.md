@@ -18,6 +18,10 @@
 - **Working CO alarms** inside, on every level and outside sleeping areas.
 - **Never plug the generator into a wall outlet.**
 
+![A house on the left and a portable generator out in the yard on the right, at least 20 feet away, its exhaust blowing away from the house and an extension cord running along the ground to the door](generator-placement.svg)
+
+**1** At least 20 feet from the house to the generator, and from any window, door, or vent. **2** Exhaust pointed away from windows, doors, and vents. **3** An extension cord long enough to reach.
+
 ## Carbon Monoxide: The Main Danger
 
 ### Why It Kills
@@ -59,6 +63,10 @@ They're often described as "flu-like." Clues that it's CO, not the flu: more tha
 - Leave 3 to 4 feet of clear space on all sides and above it, and keep it away from anything that can burn.
 - Don't stand downwind of the exhaust, and keep it away from where people sleep, play, or gather.
 
+![A generator running inside a garage whose door is rolled all the way up, with exhaust building up inside, crossed out](not-in-garage.svg)
+
+**1** The garage door rolled all the way up: still not safe. Carbon monoxide can build up to deadly levels in minutes and linger for hours. The same goes for a home, basement, crawlspace, shed, porch, or carport.
+
 ### Rain and Snow
 
 - Water and generators can electrocute you. **Dry your hands before touching the generator.**
@@ -79,6 +87,10 @@ They're often described as "flu-like." Clues that it's CO, not the flu: more tha
 
 1. **Plug appliances directly into the generator** using heavy-duty, outdoor-rated extension cords.
 2. **To power home circuits,** have a qualified, licensed electrician install a properly rated **transfer switch**. It disconnects your house from the grid so power can't flow back into the lines.
+
+![Left: a refrigerator plugged straight into a generator with an extension cord. Right: a generator's cord plugged into a wall outlet in the house, crossed out](never-backfeed.svg)
+
+**1** Plug appliances directly into the generator with a heavy-duty, outdoor-rated extension cord. **2** Never plug the generator into a wall outlet: that is backfeeding.
 
 ### Extension Cords
 

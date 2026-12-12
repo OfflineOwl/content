@@ -11,6 +11,10 @@
 5. **Seal the room:** tape plastic sheeting over windows, vents, and the door; put wet towels under the door; tape over outlets and other gaps.
 6. **Listen to the radio or alerts** and stay until officials say it's safe or tell you to evacuate.
 
+![A two-story house with a basement cut through from the side: a gas lying low outside and filling the basement, which is crossed out, and a person in a sealed interior room with no windows upstairs](which-room.svg)
+
+**1** An interior room above ground level, with as few windows and openings as possible, sealed with plastic and tape. **2** Not the basement: many toxic gases are heavier than air and collect in low areas.
+
 **Call 911** (or your local emergency number) if anyone has trouble breathing, chest tightness, seizures, or burns to the skin or eyes. For questions about a chemical exposure, call **Poison Control: 1-800-222-1222** (US).
 
 ---
@@ -101,10 +105,6 @@ Label each sheet and store them with the tape in the room you'll use.
 
 ### Step 2: Seal the Room
 
-**Door:**
-1. Put a wet towel along the bottom gap
-2. Tape plastic over the door, corners first, then all edges
-
 **Windows:**
 1. Cover with plastic sheeting
 2. Tape the corners first, then all edges
@@ -113,12 +113,20 @@ Label each sheet and store them with the tape in the room you'll use.
 1. Close them
 2. Cover with plastic and tape all edges
 
+**Door:**
+1. Tape plastic over the door, corners first, then all edges
+2. Put a wet towel along the bottom gap
+
 **Other gaps:**
 - Electrical outlets and switch plates
 - Cable and phone jacks
 - Any visible gaps to the outside
 
 **No plastic?** Stuff towels, sheets, or clothing into vents and under the door. Wax paper or aluminum foil can cover small gaps.
+
+![The inside wall of a sealed room: plastic sheeting taped over the door, a window and a vent, a wet towel along the bottom of the door, and tape over an outlet](seal-the-room.svg)
+
+**1** Windows: plastic sheeting, taped at the corners first, then all edges. **2** Vents: closed, covered with plastic, all edges taped. **3** Door: plastic taped over the door, then a wet towel along the bottom gap. **4** Other gaps: outlets, switch plates, and cable and phone jacks.
 
 ### Step 3: Stay Informed
 
@@ -207,9 +215,9 @@ CHOOSE:
 SEAL:
 1. Close doors and windows
 2. HVAC and fans OFF, dampers closed
-3. Wet towel under door
-4. Plastic over windows, vents, door
-5. Tape corners first, then edges
+3. Plastic over windows, vents, door
+4. Tape corners first, then edges
+5. Wet towel under door
 
 TIME:
 Usually a few hours. Follow official

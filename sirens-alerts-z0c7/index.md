@@ -13,6 +13,10 @@ If an outdoor siren sounds, or your phone, radio, or TV sounds an emergency aler
 5. DON'T CALL 911 TO ASK WHY THE SIRENS ARE SOUNDING. Call 911 (or your local emergency number) only for an actual emergency.
 6. STAY PROTECTED UNTIL THE WARNING EXPIRES or officials say the danger has passed. Sirens do not sound an all-clear. Silence does not mean safe.
 
+![A timeline: a siren that sounds for about 3 minutes and stops, a dashed second round a few minutes later, and below them a house with a long bar that runs on well past the siren](siren-timeline.svg)
+
+Time runs left to right, and a line above the baseline is the siren sounding. **1** A siren usually sounds for about 3 minutes, then stops. **2** Some places sound it again every few minutes. **3** Stay protected until the warning expires or officials say the danger has passed. The silence in between tells you nothing: sirens do not sound an all-clear.
+
 ---
 
 ## Get Emergency Help If
@@ -55,6 +59,10 @@ WHO SOUNDS THEM: city or county officials (police, fire, or emergency management
 
 TONES: many communities use one tone for everything. Others use two. Illinois, for example, uses a steady "alert" tone for storms, tornado warnings, and chemical incidents, and a rising-and-falling "attack" tone for an attack on the country. Don't assume your town matches a pattern you read somewhere. Look yours up.
 
+![Two siren signals drawn as pitch over time: a flat line for a steady tone, and a wave for a tone that rises and falls](siren-tones.svg)
+
+Each line shows a siren's pitch over time: the higher the line, the higher the pitch. In Illinois, for example: **1** A steady "alert" tone for storms, tornado warnings, and chemical incidents. **2** A rising-and-falling "attack" tone for an attack on the country. Many communities use one tone for everything.
+
 HOW LONG THEY SOUND: usually about 3 minutes, then they stop to save the motor and the backup battery. Some places sound them again every few minutes. A siren that has gone quiet tells you nothing about whether the danger is over.
 
 NO ALL-CLEAR: sirens do not sound an all-clear. The end of the danger is announced on radio, TV, and phones, or the warning simply expires.
@@ -91,7 +99,7 @@ LIMITS TO KNOW:
 
 ---
 
-## Emergency Alert System (EAS) on Radio and Tv
+## Emergency Alert System (EAS) on Radio and TV
 
 EAS is the national public warning system. It interrupts broadcast radio and TV, cable, and satellite radio and TV with an alert tone and a message.
 
@@ -101,7 +109,7 @@ EAS is the national public warning system. It interrupts broadcast radio and TV,
 
 ---
 
-## NOAA Weather Radio (Nwr)
+## NOAA Weather Radio (NWR)
 
 NWR is a network of more than 1,000 NWS transmitters covering all 50 states, coastal waters, and US territories. It broadcasts forecasts, watches, and warnings 24 hours a day, and it carries non-weather emergencies too: chemical releases, earthquakes, AMBER Alerts, even 911 outages.
 
