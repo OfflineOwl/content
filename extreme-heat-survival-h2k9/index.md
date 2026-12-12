@@ -8,15 +8,21 @@
 
 1. **Call 911** (or your local emergency number).
 2. **Move them somewhere cooler**, such as shade or an air-conditioned room, and remove extra clothing.
-3. **Cool them immediately, while you wait for help.** The fastest way is to put their body, from the neck down, in cool or cold water (a tub, kiddie pool, or tarp filled with water) for about 15 minutes or until they're alert again. Support their head above the water and stay with them.
+3. **Cool them immediately, while you wait for help.** The fastest way is to put their body, from the neck down, in cool or cold water (a tub, kiddie pool, or tarp filled with water) for 15 minutes, or until they're alert again if that comes sooner. Support their head above the water and stay with them.
 4. **If you can't immerse them,** use a cold shower or hose, soak sheets or towels in ice water and cover them, or wet their skin and fan them. Add ice packs to the neck, armpits, and groin.
 5. **Don't give them anything to drink**, and don't give aspirin or acetaminophen (Tylenol). If they're unconscious but breathing, lay them on their side. If they stop breathing, start CPR.
 
 ![A person lying back in a tub of water up to the neck, a helper kneeling beside the tub with a hand under the back of their head, and a clock showing fifteen minutes](cool-in-water.svg)
 
-**1** Their body in cool or cold water from the neck down: a tub, kiddie pool, or tarp filled with water. **2** Support their head above the water, and stay with them. **3** About 15 minutes, or until they're alert again.
+**1** Their body in cool or cold water from the neck down: a tub, kiddie pool, or tarp filled with water. **2** Support their head above the water, and stay with them. **3** 15 minutes, or until they're alert again if that comes sooner.
 
 **Heat exhaustion** (heavy sweating; cold, pale, clammy skin; fast, weak pulse; nausea; dizziness; weakness): move to a cool place, loosen clothes, apply cool wet cloths or take a cool bath, and sip water. **Get medical help right away if they vomit, get worse, become confused, or don't improve within 1 hour.**
+
+**Don't wait the hour:**
+
+- **If they pass out, call 911**, even if they come round.
+- **If they're at higher risk** (65 or older, a baby or child, pregnant, or living with a chronic illness), get them medical care now, for any heat symptom, even cramps.
+- **If it happened at work,** take them to a clinic or emergency room, or call 911 if you can't get there.
 
 ## Heat Exhaustion vs. Heat Stroke
 
@@ -28,7 +34,7 @@
 | **Pulse** | Fast and weak | Fast and strong |
 | **Mind** | Alert, but may feel dizzy, weak, or faint | **Confused, slurred speech, strange behavior, seizures, or unconscious** |
 | **Other signs** | Nausea or vomiting, muscle cramps, tiredness, headache, fainting | Headache, dizziness, nausea |
-| **What to do** | Cool down, sip water, rest. Get help if vomiting, worsening, or not better in 1 hour. | Call 911. Cool them fast. Nothing to drink. |
+| **What to do** | Cool down, sip water, rest. Get help if vomiting, worsening, or not better in 1 hour. Passed out: call 911. Higher risk or at work: get medical care now. | Call 911. Cool them fast. Nothing to drink. |
 
 **Sweating doesn't rule out heat stroke.** Confusion or other changes in behavior are the key warning sign. When in doubt, treat it as heat stroke.
 
@@ -41,11 +47,11 @@ This guide doesn't replace first aid training or professional medical care.
 1. **Call 911.**
 2. **Move the person to a cooler place** and remove excess clothing.
 3. **Cool them as fast as you can, starting right away:**
-   - **Best:** whole-body (neck-down) immersion in cool to cold water for about 15 minutes, or until they're alert and acting normally again. Water anywhere from cold to cool tap temperature works; getting them into water quickly matters most.
+   - **Best:** whole-body (neck-down) immersion in cool to cold water for 15 minutes, or until they're alert and acting normally again if that comes sooner. This is the 2024 American Heart Association and American Red Cross first aid guideline; OSHA also calls a cold-water or ice bath the best way to cool someone fast. Water anywhere from cold to cool tap temperature works; getting them into water quickly matters most.
    - **If immersion isn't possible:** a cold shower, ice-water-soaked sheets or towels, ice packs, wetting the skin while fanning, or any combination. Ice packs on the armpits and groin alone cool too slowly to rely on by themselves.
 4. **Stay with them** and keep cooling until help arrives.
-5. **Don't give them anything to drink.** Don't give fever medicines such as aspirin or acetaminophen; they don't help with heat stroke.
-6. **If they're unconscious and breathing,** place them on their side. If they're not breathing normally, start CPR.
+5. **Don't give them anything to drink.** Don't give fever medicines such as aspirin or acetaminophen; they won't help and may be harmful.
+6. **If they're unconscious and breathing,** roll them onto their side, unless you think they hurt their neck or back in a fall. If their breathing stops, roll them onto their back and start CPR.
 
 ![A person lying on their back seen from above with water drops on the skin, a fan blowing air over them, and ice packs at the neck, both armpits and the groin](cool-without-immersion.svg)
 
@@ -56,8 +62,14 @@ If you can't immerse them: **1** Wet their skin, or cover them with sheets or to
 1. Move to a cool place, ideally with air conditioning.
 2. Loosen or remove tight and extra clothing.
 3. Put cool, wet cloths on the body, or take a cool bath.
-4. Sip water or a sports drink.
+4. Sip water or a sports drink. Give nothing by mouth while they're vomiting.
 5. **Get medical help right away if** the person is vomiting, symptoms get worse, they become confused (treat as heat stroke), or symptoms last longer than 1 hour.
+
+**Don't wait to see whether it passes if:**
+
+- **They passed out.** Call 911, even if they've come round. MedlinePlus says to call 911 if a person with heat illness loses consciousness at any time, and CDC lists passing out as a sign of heat stroke.
+- **They're at higher risk:** 65 or older, a baby or child, pregnant, or living with a chronic condition. CDC says to seek medical care immediately for any symptoms of heat illness in these groups (see "Who's Most at Risk").
+- **It happened at work.** NIOSH says to take a worker with heat exhaustion to a clinic or emergency room for evaluation and treatment, to call 911 if medical care isn't available, and to have someone stay with them until help arrives.
 
 ### Heat Cramps
 
@@ -66,13 +78,20 @@ Painful muscle cramps or spasms, usually with heavy sweating during hard work or
 1. Stop the activity and move to a cool place.
 2. Drink water or a sports drink. Don't take salt tablets.
 3. Wait for the cramps to go away before doing more activity.
-4. Get medical help if cramps last longer than 1 hour, or if the person is on a low-sodium diet or has heart problems.
+4. **Get medical help right away if** cramps last longer than 1 hour, or if the person is on a low-sodium diet or has heart problems.
 
-### Heat Syncope (Fainting or Dizziness)
+For someone at higher risk (65 or older, a child, pregnant, or chronically ill), CDC says to get medical care immediately, even for cramps alone.
 
-1. Sit or lie down in a cool place.
-2. Slowly drink water, clear juice, or a sports drink.
-3. Get medical help if they don't recover quickly, or if they were confused or hit their head.
+### Fainting and Dizziness (Heat Syncope)
+
+**If they passed out, call 911**, even if they come round quickly. Passing out can be a sign of heat stroke.
+
+1. Lay them down in a cool place and raise their feet about 12 inches (30 cm).
+2. Put cool, wet cloths on their skin and fan them.
+3. Once they're fully alert and not vomiting, let them slowly drink water, clear juice, or a sports drink.
+4. If they become confused, pass out again, or have a seizure, treat it as heat stroke.
+
+**Dizzy or light-headed, but didn't pass out:** sit or lie down in a cool place and slowly drink water, clear juice, or a sports drink. Call 911 if they get worse or don't improve.
 
 ### Heat Rash
 
@@ -100,12 +119,14 @@ Clusters of small red bumps or blisters, often on the neck, chest, groin, or in 
 
 **Check on these people at least twice a day during a heat wave.** Ask how they're feeling, and look for confusion, weakness, or a hot home.
 
+**Don't wait for symptoms to pass in someone at higher risk.** CDC says older adults, babies and children, pregnant people, and people with chronic conditions should get medical care immediately for any symptoms of heat illness, including muscle cramps, headache, nausea, or vomiting. CDC's pages for outdoor workers, athletes, and people without air conditioning give the same advice.
+
 ## Know the Alerts (US National Weather Service)
 
 - **Heat Advisory:** dangerous heat is expected. Take precautions.
 - **Extreme Heat Watch:** dangerous, possibly life-threatening heat is possible in the next few days. (Called "Excessive Heat Watch" before March 2025.)
 - **Extreme Heat Warning:** dangerous, life-threatening heat is expected or happening. Take action now. (Formerly "Excessive Heat Warning.")
-- **HeatRisk:** a 0 to 4 color-coded forecast (green, yellow, orange, red, magenta) of how dangerous heat is for health in your area. Orange (2) affects most people who are sensitive to heat; red (3) and magenta (4) affect anyone without effective cooling and hydration.
+- **HeatRisk:** a 0 to 4 color-coded forecast (green, yellow, orange, red, magenta) of how dangerous heat is for health in your area, alongside the alerts above. Yellow (1) mainly affects people who are extremely sensitive to heat and lack cooling or water; orange (2) affects people who are sensitive to heat, especially without cooling or water; red (3) and magenta (4) affect anyone without cooling or water. Magenta is rare or long-lasting extreme heat with no relief overnight.
 
 The **heat index** combines temperature and humidity to show how hot it feels. It's measured in shade: **full sun can make it feel up to 15°F hotter.** Danger levels vary by person and region, so follow local alerts.
 
@@ -150,7 +171,7 @@ See the Cooling Strategies in Extreme Heat guide for more ways to cool down with
 ### Never Leave Anyone in a Parked Car
 
 - A car can heat up almost **20°F in 10 minutes**, even with a window cracked open. It can become dangerous even on a mild day in the 70s.
-- A child's body heats up 3 to 5 times faster than an adult's.
+- A child's body temperature rises 3 to 5 times faster than an adult's.
 - **Never leave children, older adults, or pets in a parked car, even for a minute.**
 - Always check the back seat before you lock the car.
 - **If you see a child or pet alone in a hot car, call 911.**
@@ -163,7 +184,7 @@ See the Cooling Strategies in Extreme Heat guide for more ways to cool down with
 ## During a Power Outage in the Heat
 
 - Go to a cooling center or another place with power if you can, especially for at-risk people.
-- Never run a generator indoors or in a garage, even to power an air conditioner. Keep it outdoors, at least 20 feet from windows, doors, and vents. See the Generator Safety guide.
+- Never run a generator indoors or in a garage, even to power an air conditioner. Keep the generator and its fuel outdoors, at least 20 feet from windows, doors, and attached garages. See the Generator Safety guide.
 - Use battery-powered fans only while the indoor temperature is below 90°F.
 
 ## Practice
@@ -178,7 +199,7 @@ See the Cooling Strategies in Extreme Heat guide for more ways to cool down with
 
 2. *Your partner comes in from mowing the lawn drenched in sweat, pale, clammy, dizzy and queasy, but alert and making sense. An hour later, after resting in a cool room with cool cloths and sips of water, they feel no better and have just vomited.*
 
-   **Answer:** Get medical help now. This began as heat exhaustion, and the first hour was handled correctly, but vomiting or no improvement within 1 hour is the point to stop treating it at home. Keep cooling them while you get help. If they become confused or pass out, it is heat stroke: call 911 and cool them fast.
+   **Answer:** Get medical help now. This began as heat exhaustion, and the first hour was handled correctly, but vomiting or no improvement within 1 hour is the point to stop treating it at home. Keep cooling them while you get help. If they become confused or pass out, call 911 and cool them fast. Had your partner been 65 or older, pregnant, or chronically ill, or had this happened at work, the right move would have been medical care straight away, not an hour of waiting.
 
 3. *It is a mild, sunny day in the 70s. Your baby has just fallen asleep in the car seat and you need two minutes in the pharmacy. You could crack the windows.*
 
@@ -206,6 +227,10 @@ fast weak pulse; nausea; dizziness.
    cloths or bath, sip water
 -> Get help: vomiting, worse, confused,
    or not better in 1 hour
+-> Get care NOW if 65+, a child,
+   pregnant, chronically ill, or
+   it happened at work
+-> Passed out: CALL 911
 
 STAY SAFE
 - AC is best; cooling centers
@@ -223,19 +248,28 @@ STAY SAFE
 - [CDC: Heat and Health Risk Factors](https://www.cdc.gov/heat-health/risk-factors/)
 - [CDC: Heat and Infants and Children](https://www.cdc.gov/heat-health/risk-factors/infants-and-children.html)
 - [CDC: Heat and Older Adults (Aged 65+)](https://www.cdc.gov/heat-health/risk-factors/heat-and-older-adults-aged-65.html)
+- [CDC: Heat and Chronic Conditions](https://www.cdc.gov/heat-health/risk-factors/heat-and-chronic-conditions.html)
+- [CDC: Heat and Pregnancy](https://www.cdc.gov/heat-health/risk-factors/heat-and-pregnancy.html)
+- [CDC: Heat and Outdoor Workers](https://www.cdc.gov/heat-health/risk-factors/heat-and-outdoor-workers.html)
+- [CDC: Heat and Athletes](https://www.cdc.gov/heat-health/risk-factors/heat-and-athletes.html)
+- [CDC: Heat and People without Air Conditioning](https://www.cdc.gov/heat-health/risk-factors/heat-and-low-income.html)
 - [CDC NIOSH: Heat-Related Illnesses](https://www.cdc.gov/niosh/heat-stress/about/illnesses.html)
 - [CDC NIOSH: Heat Stress Recommendations](https://www.cdc.gov/niosh/heat-stress/recommendations/index.html)
-- [American Heart Association and American Red Cross: 2024 First Aid Guidelines](https://www.ahajournals.org/doi/full/10.1161/CIR.0000000000001281)
+- [OSHA: Heat-Related Illnesses and First Aid](https://www.osha.gov/heat-exposure/illness-first-aid)
+- [MedlinePlus: Heat Emergencies](https://medlineplus.gov/ency/article/000056.htm)
+- [MedlinePlus: Unconsciousness, First Aid](https://medlineplus.gov/ency/article/000022.htm)
+- [American Heart Association and American Red Cross: 2024 Guidelines for First Aid (heat stroke cooling)](https://cpr.heart.org/en/resuscitation-science/2024-first-aid-guidelines)
 - [American Red Cross: Extreme Heat Safety](https://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/extreme-heat-safety.html)
 - [National Weather Service: Heat Watches and Warnings](https://www.weather.gov/safety/heat-ww)
 - [National Weather Service: During a Heat Wave](https://www.weather.gov/safety/heat-during)
 - [NOAA: HeatRisk](https://www.wpc.ncep.noaa.gov/heatrisk/)
 - [NHTSA: Child Heatstroke Prevention](https://www.nhtsa.gov/campaign/heatstroke)
 - [Ready.gov: Extreme Heat](https://www.ready.gov/heat)
+- [Ready.gov: Power Outages (generator safety)](https://www.ready.gov/power-outages)
 - [World Health Organization: Heatwaves, How to Stay Cool](https://www.who.int/news-room/questions-and-answers/item/heatwaves-how-to-stay-cool)
 
 ---
 
-Last reviewed: November 2026
+Last reviewed: December 2026
 
 *License: CC-BY-SA 4.0*

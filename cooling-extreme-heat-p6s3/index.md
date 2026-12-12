@@ -1,6 +1,6 @@
 # Cooling Strategies in Extreme Heat
 
-> **Air conditioning is the best protection in a heat wave.** When you don't have it, these steps can lower your risk, but they have limits. If your home stays above 90°F (32°C) or anyone shows signs of heat illness, get to a cooler place.
+> **Air conditioning is the best protection in a heat wave.** When you don't have it, these steps can lower your risk, but they have limits. If you can't keep your home cool, or anyone shows signs of heat illness, get to a cooler place.
 
 ## Do this now
 
@@ -13,7 +13,7 @@
 ## Fans: Know the Limit
 
 - **Below 90°F (32°C) indoors:** fans help by moving air over your skin. Wetting your skin first helps more.
-- **Above 90°F (32°C) indoors:** don't point a fan at yourself. It can blow hot air on you and raise your body temperature. Get to a cooler place instead.
+- **Above 90°F (32°C) indoors:** don't point a fan at yourself. It can blow hot air on you and raise your body temperature. Cool down with water instead (see "Water Cooling"), and see "When to Go to a Cooling Center."
 - **Use fans to move air, not just to blow it on you:** at night, put a fan in a window to pull in cooler outside air, or to push hot air out.
 - Keep a thermometer indoors so you know which side of 90°F you're on.
 
@@ -71,11 +71,12 @@ Water on your skin is one of the most effective ways to cool down without air co
 
 ## Sleeping in the Heat
 
-- Sleep in the coolest room in your home. In a multi-story home, that's usually the lowest floor.
+- Sleep in the coolest room in your home.
 - Use only a light cotton sheet, or none.
 - Take a cool shower before bed, and keep a spray bottle or damp cloth nearby.
 - Open windows at night if it's cooler outside, and use a window fan to pull in the cooler air.
-- If your bedroom stays above 90°F at night, don't rely on a fan. Find somewhere cooler to sleep if you can, especially for older adults, babies, and anyone who is ill.
+- The World Health Organization advises keeping rooms below 24°C (about 75°F) at night, especially for babies, adults over 60, and people with chronic conditions.
+- If your bedroom stays above 90°F at night, don't rely on a fan. During an Extreme Heat Warning, the National Weather Service advises staying in an air-conditioned space as much as possible, including overnight.
 
 ## Protect People at Higher Risk
 
@@ -85,6 +86,7 @@ Water on your skin is one of the most effective ways to cool down without air co
 - They may not feel thirsty or notice they're overheating. Remind them to drink, and offer cool drinks.
 - Many medicines affect how the body handles heat. Ask a doctor or pharmacist.
 - Help them get to a cooling center if their home is hot.
+- **If they have any symptoms of heat illness, get them medical care right away,** even for muscle cramps, headache, nausea, or vomiting (CDC).
 
 ### Babies and Children
 
@@ -92,6 +94,7 @@ Water on your skin is one of the most effective ways to cool down without air co
 - Offer fluids often. Avoid very cold or very sugary drinks. For babies, ask a pediatrician how to keep them hydrated.
 - Limit outdoor play to cooler times of day.
 - **Never leave a child in a parked car, even for a minute.** A car can heat up almost 20°F in 10 minutes, even with a window cracked.
+- **If a child has any symptoms of heat illness, get medical care right away** (CDC).
 
 ### Others at Higher Risk
 
@@ -100,6 +103,8 @@ Water on your skin is one of the most effective ways to cool down without air co
 - People who take medicines that affect sweating, fluids, or alertness
 - People who live alone, have disabilities, or have no air conditioning or cool place to go
 - Outdoor workers and athletes
+
+CDC says pregnant people and people with chronic conditions should seek medical care immediately for any symptoms of heat illness. Its pages for outdoor workers, athletes, and people without air conditioning give the same advice.
 
 ### Pets
 
@@ -119,9 +124,9 @@ These signs and first aid steps match the Extreme Heat Survival guide, which has
 
 1. **Call 911.**
 2. Move them to a cooler place and remove extra clothing.
-3. **Cool them immediately.** Best: put their body, neck down, in cool or cold water (a tub or kiddie pool) for about 15 minutes or until they're alert again, supporting their head. If you can't, use a cold shower or hose, ice-water-soaked sheets or towels, wet skin plus fanning, and ice packs on the neck, armpits, and groin.
+3. **Cool them immediately.** Best: put their body, neck down, in cool or cold water (a tub or kiddie pool) for 15 minutes, or until they're alert again if that comes sooner, supporting their head. If you can't, use a cold shower or hose, ice-water-soaked sheets or towels, wet skin plus fanning, and ice packs on the neck, armpits, and groin.
 4. **Don't give them anything to drink** or any aspirin or acetaminophen.
-5. Stay with them. If they're unconscious but breathing, lay them on their side. If they stop breathing, start CPR.
+5. Stay with them. If they're unconscious but breathing, roll them onto their side. If their breathing stops, roll them onto their back and start CPR.
 
 ### Heat Exhaustion
 
@@ -130,24 +135,31 @@ These signs and first aid steps match the Extreme Heat Survival guide, which has
 1. Move to a cool place.
 2. Loosen or remove tight and extra clothing.
 3. Put cool, wet cloths on the body or take a cool bath.
-4. Sip water.
+4. Sip water, but give nothing by mouth while they're vomiting.
 5. **Get medical help right away if** they vomit, get worse, become confused, or don't improve within 1 hour.
+
+**Don't wait the hour if:**
+
+- **They passed out.** Call 911, even if they've come round. Passing out can be a sign of heat stroke.
+- **They're at higher risk:** 65 or older, a baby or child, pregnant, or living with a chronic condition. CDC says to seek medical care immediately for any heat illness symptoms in these groups, cramps included.
+- **It happened at work.** NIOSH says to take a worker with heat exhaustion to a clinic or emergency room, or call 911 if medical care isn't available.
 
 ### Heat Cramps
 
 **Signs:** painful muscle cramps or spasms, usually with heavy sweating.
 
-Stop activity, move to a cool place, and drink water or a sports drink. Get medical help if cramps last over 1 hour, or if the person has heart problems or is on a low-sodium diet.
+Stop activity, move to a cool place, and drink water or a sports drink. Get medical help right away if cramps last over 1 hour, or if the person has heart problems or is on a low-sodium diet. For someone at higher risk, get medical care now, even for cramps alone.
 
 ## When to Go to a Cooling Center
 
-Leave for an air-conditioned place if:
+Go to an air-conditioned place if:
 
-- Your home is **above 90°F (32°C)** indoors
-- Cooling strategies aren't bringing relief
-- Anyone in the home is older, very young, pregnant, or has a chronic illness, and the heat will last
-- Anyone has signs of heat exhaustion (and call 911 for heat stroke)
-- The power is out during a heat wave
+- **You have no air conditioning during extreme heat.** Ready.gov and the Red Cross both say to go to a cooling center or another cool place.
+- **An Extreme Heat Warning is in effect.** The National Weather Service advises staying in an air-conditioned space as much as possible, including overnight.
+- **You can't keep your home cool.** The World Health Organization advises keeping rooms below 32°C (about 90°F) during the day and 24°C (about 75°F) at night. If you can't, it says to spend 2 to 3 hours of the day somewhere cool, such as an air-conditioned public building.
+- **Anyone in the home is 65 or older, very young, pregnant, or chronically ill.** The National Weather Service says people especially vulnerable to heat should stay in the coolest available place, and CDC tells older adults without air conditioning to find an air-conditioned shelter.
+- **Anyone has signs of heat exhaustion.** Get them somewhere cool right away (and call 911 for heat stroke).
+- **The power is out in extreme heat.** Ready.gov says to go to a community location with power.
 
 Options include public cooling centers, libraries, community centers, malls, and friends or family with air conditioning.
 
@@ -173,13 +185,13 @@ Options include public cooling centers, libraries, community centers, malls, and
 
 ## Practice
 
-**10-minute drill:** Do a heat walk-through of your home on an ordinary day. Put a thermometer in the room you use most, or find out that you need to buy one. Note which windows get direct sun and whether each has a blind, curtain or shade you can close. Pick the coolest room to sleep in, usually on the lowest floor, and the two windows on opposite sides that would give a cross-breeze at night. Then write down the nearest air-conditioned place you could reach, its opening hours and how you would get there, and put the note with your cooling supplies.
+**10-minute drill:** Do a heat walk-through of your home on an ordinary day. Put a thermometer in the room you use most, or find out that you need to buy one. Note which windows get direct sun and whether each has a blind, curtain or shade you can close. Pick the coolest room to sleep in, and the two windows on opposite sides that would give a cross-breeze at night. Then write down the nearest air-conditioned place you could reach, its opening hours and how you would get there, and put the note with your cooling supplies.
 
 **What would you do?**
 
 1. *It is 3 p.m. on the second day of a heat wave. You have no air conditioning, the thermometer in the living room reads 94°F, and the box fan blowing on your face feels like the only relief.*
 
-   **Answer:** Turn the fan away from yourself and plan to leave for the hottest hours. Above 90°F indoors, a fan blowing on you can raise your body temperature even while it feels pleasant. Go to an air-conditioned place such as a library, mall or cooling center. Until you can, use water: a cool shower or bath, wet cloths, damp clothing, and keep drinking. Save the fan for tonight, in a window, pulling in cooler outside air.
+   **Answer:** Turn the fan away from yourself and plan to leave for the hottest hours. Above 90°F indoors, a fan blowing on you can raise your body temperature even while it feels pleasant. At 94°F the room is also past the World Health Organization's daytime limit of 32°C (about 90°F), and when you can't keep your home cool, WHO says to spend 2 to 3 hours of the day somewhere cool. Go to an air-conditioned place such as a library, mall or cooling center. Until you can, use water: a cool shower or bath, wet cloths, damp clothing, and keep drinking. Save the fan for tonight, in a window, pulling in cooler outside air.
 
 2. *Mid-afternoon, the apartment feels stuffy and you want to throw open every window for fresh air. It is 99°F outside and 86°F inside.*
 
@@ -187,7 +199,7 @@ Options include public cooling centers, libraries, community centers, malls, and
 
 3. *The power has been out since morning and the heat is forecast to last three more days. Your pregnant sister and her toddler are staying with you. Everyone is managing with wet towels, and she says they are fine where they are.*
 
-   **Answer:** Go now, before anyone has symptoms. A power outage in a heat wave is a reason to leave on its own, and so is a household with someone pregnant or very young when the heat is going to last. Find an air-conditioned place: a cooling center, a community center, or friends or family with power. In the US, call 2-1-1 to find one. On the way and once there, keep everyone drinking and watch for signs of heat illness.
+   **Answer:** Go now, before anyone has symptoms. A power outage in extreme heat is a reason to leave on its own: Ready.gov says to go to a community location with power. A household with someone pregnant or very young is another: the National Weather Service says people especially vulnerable to heat should stay in the coolest available place. Find an air-conditioned place: a cooling center, a community center, or friends or family with power. In the US, call 2-1-1 to find one. On the way and once there, keep everyone drinking and watch for signs of heat illness. If your sister or the toddler shows any symptom, even cramps or a headache, CDC says to get medical care right away rather than wait.
 
 ## Quick Reference
 
@@ -220,6 +232,9 @@ Heavy sweat; cold, clammy skin; weak.
 Cool down, sip water. Get help if
 vomiting, worse, confused, or not
 better in 1 hour.
+Get care NOW if 65+, a child,
+pregnant, chronically ill, or at
+work. Passed out: CALL 911.
 
 NEVER leave kids or pets in a car.
 ```
@@ -231,14 +246,26 @@ NEVER leave kids or pets in a car.
 - [CDC: Heat and Health Risk Factors](https://www.cdc.gov/heat-health/risk-factors/)
 - [CDC: Heat and Older Adults](https://www.cdc.gov/heat-health/risk-factors/heat-and-older-adults-aged-65.html)
 - [CDC: Heat and Infants and Children](https://www.cdc.gov/heat-health/risk-factors/infants-and-children.html)
+- [CDC: Heat and Chronic Conditions](https://www.cdc.gov/heat-health/risk-factors/heat-and-chronic-conditions.html)
+- [CDC: Heat and Pregnancy](https://www.cdc.gov/heat-health/risk-factors/heat-and-pregnancy.html)
+- [CDC: Heat and Outdoor Workers](https://www.cdc.gov/heat-health/risk-factors/heat-and-outdoor-workers.html)
+- [CDC: Heat and Athletes](https://www.cdc.gov/heat-health/risk-factors/heat-and-athletes.html)
+- [CDC: Heat and People without Air Conditioning](https://www.cdc.gov/heat-health/risk-factors/heat-and-low-income.html)
+- [CDC NIOSH: Heat-Related Illnesses](https://www.cdc.gov/niosh/heat-stress/about/illnesses.html)
 - [CDC NIOSH: Heat Stress Recommendations](https://www.cdc.gov/niosh/heat-stress/recommendations/index.html)
-- [American Heart Association and American Red Cross: 2024 First Aid Guidelines](https://www.ahajournals.org/doi/full/10.1161/CIR.0000000000001281)
+- [OSHA: Heat-Related Illnesses and First Aid](https://www.osha.gov/heat-exposure/illness-first-aid)
+- [MedlinePlus: Heat Emergencies](https://medlineplus.gov/ency/article/000056.htm)
+- [MedlinePlus: Unconsciousness, First Aid](https://medlineplus.gov/ency/article/000022.htm)
+- [American Heart Association and American Red Cross: 2024 Guidelines for First Aid (heat stroke cooling)](https://cpr.heart.org/en/resuscitation-science/2024-first-aid-guidelines)
+- [American Red Cross: Extreme Heat Safety](https://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/extreme-heat-safety.html)
 - [National Weather Service: During a Heat Wave](https://www.weather.gov/safety/heat-during)
+- [National Weather Service: Understanding Heat Alerts](https://www.weather.gov/safety/heat-ww)
 - [World Health Organization: Heatwaves, How to Stay Cool](https://www.who.int/news-room/questions-and-answers/item/heatwaves-how-to-stay-cool)
 - [Ready.gov: Extreme Heat](https://www.ready.gov/heat)
+- [Ready.gov: Power Outages](https://www.ready.gov/power-outages)
 
 ---
 
-Last reviewed: November 2026
+Last reviewed: December 2026
 
 *License: CC-BY-SA 4.0*
