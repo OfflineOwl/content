@@ -1764,9 +1764,11 @@ body {
 //   of discharge (Victron's cycle-life table) and the Solar Power for Emergencies guide's formula.
 // - Insulin: FDA. Oxygen flow rate: American Lung Association. Dialysis: National Kidney Foundation.
 // - Fuel containers: CPSC. Lined toilet: Washington State Department of Health.
-// Two steps are not on any official list and are marked where they appear: filling containers
-// while the tap runs (it follows from FEMA's warning about water pressure) and going in person for
-// help when 911 can't be reached (FEMA warns 911 may be hard to reach; the step is the library's).
+// One step is not on any official list and is marked where it appears: filling containers while
+// the tap runs (it follows from FEMA's warning about water pressure). When a 911 call won't go
+// through, the app says to text 911, which is 911.gov's advice ("call if you can, text if you
+// can't"); it gives no in-person fallback, because no primary source for one was found, and the
+// EMP & Grid-Down guide says the same.
 
 var GD_RANK = { power: 0, water: 1, meds: 2, food: 3 } // ties go to the more dangerous shortage
 
@@ -2812,8 +2814,8 @@ Owl.app({
               summary: 'Don’t wait for the power to come back.',
               steps: [
                 'Call 911. FEMA warns it may be hard to reach once phone networks lose their backup power.',
-                'If you can’t get through, take the person to a hospital, or send someone to the nearest fire station. This step is this library’s advice, not an official instruction.',
-                'Take the device, its supplies and the medicine list with you.',
+                'If the call won’t go through, text 911. Texting 911 doesn’t work everywhere: where it doesn’t, you should get an immediate reply saying the text was not delivered.',
+                'If you leave to get help, take the device, its supplies and the medicine list with you.',
               ],
             },
             device: {
@@ -3008,6 +3010,7 @@ Owl.app({
     { name: 'FEMA: Power Outage Incident Annex to the Response and Recovery Federal Interagency Operational Plans, June 2017 (PDF)', url: 'https://www.fema.gov/sites/default/files/2020-07/fema_incident-annex_power-outage.pdf' },
     { name: 'FEMA and American Red Cross: Food and Water in an Emergency, FEMA 477 (PDF)', url: 'https://www.fema.gov/pdf/library/f&web.pdf' },
     { name: 'CDC: What to Do to Protect Yourself During a Power Outage', url: 'https://www.cdc.gov/natural-disasters/response/what-to-do-protect-yourself-during-a-power-outage.html' },
+    { name: '911.gov: FAQ About Calling 911 (texting 911)', url: 'https://www.911.gov/calling-911/frequently-asked-questions/' },
     { name: 'CDC: Making Water Safe in an Emergency', url: 'https://www.cdc.gov/water-emergency/about/index.html' },
     { name: 'EPA: Emergency Disinfection of Drinking Water', url: 'https://www.epa.gov/ground-water-and-drinking-water/emergency-disinfection-drinking-water' },
     { name: 'CDC: How to Create and Store an Emergency Water Supply', url: 'https://www.cdc.gov/water-emergency/about/how-to-create-and-store-an-emergency-water-supply.html' },
