@@ -9,7 +9,7 @@ If the power is out and it looks widespread:
 1. **Deal with danger first.** Move anyone on powered medical equipment to backup power and note when it will run out. Stay far away from downed lines.
 2. **Find out what is happening.** Turn on a battery or hand-crank radio. Text one out-of-area contact, then put your phone in low power mode.
 3. **Keep the refrigerator and freezer shut.** A closed refrigerator stays cold for about 4 hours; a full freezer for about 48 hours (24 if half full).
-4. **Switch off and unplug appliances and electronics.** Power can return with damaging surges. Leave one lamp switched on so you know when it is back.
+4. **Switch off and unplug appliances and electronics.** Power can return with damaging surges. Leave one light switched on so you know when it is back.
 5. **If it may last, store water now.** Fill clean containers while the taps still run, especially if your water comes from a well pump.
 6. **Decide early whether to leave.** In dangerous heat or cold, or if medical equipment or medicine is at risk, go to a place with power before nightfall, not after.
 
@@ -25,7 +25,7 @@ Call 911 (or your local emergency number) if:
 - **A medical device's backup power is about to run out** and you cannot reach a place with power.
 - **Someone has had an electric shock,** or you see fire or a downed power line.
 
-If phones are not working, send someone to the nearest fire station, police station, or hospital.
+If a call to 911 will not go through, try a text. Text-to-911 does not work everywhere; where it does not, you should get an immediate reply saying the text was not delivered.
 
 ## What Is Likely, and What Is Not
 
@@ -37,9 +37,9 @@ If phones are not working, send someone to the nearest fire station, police stat
 
 **The ordinary case is bigger than most people think.** In 2024, the average US electricity customer went about 11 hours without power, nearly double the average of the previous decade, and 80% of those hours came from major events. Hurricane Helene alone cut power to 5.9 million customers across 10 states, and customers in South Carolina averaged nearly 53 hours without power for the year.
 
-**Solar storms are real and watched.** Eruptions on the sun can send a cloud of charged particles toward Earth. When it arrives, it disturbs Earth's magnetic field and drives stray currents through long power lines, which can overheat large transformers and trip protective equipment. In March 1989, a storm blacked out Québec's grid for nine hours. In October 2003, another caused a blackout in Sweden. The 1859 Carrington storm, the strongest known, interfered with telegraph systems widely; nothing that strong has struck the modern grid. In May 2024, the first G5 storm since 2003 arrived after forecasters had warned grid operators in time for them to take protective steps.
+**Solar storms are real and watched.** Eruptions on the sun can send a cloud of charged particles toward Earth. When it arrives, it disturbs Earth's magnetic field and drives stray currents through long power lines, which can overheat large transformers and trip protective equipment. In March 1989, a storm blacked out Québec's grid for nine hours. In October 2003, another caused a blackout in Sweden. The 1859 Carrington storm, the strongest known, interfered with telegraph systems widely; nothing that strong has struck the modern grid. In May 2024, a storm reached G5 for the first time since 2003. NOAA's forecasters notified grid operators so they could take protective action.
 
-NOAA's Space Weather Prediction Center (spaceweather.gov) forecasts these storms and rates them from G1 to G5. The fastest eruptions reach Earth in 15 to 18 hours and slower ones take several days, so there is usually time to charge devices and fill the car. A solar storm threatens the grid. It does not reach into a drawer and damage a flashlight, a radio, or a phone.
+NOAA's Space Weather Prediction Center (spaceweather.gov) forecasts these storms and rates them from G1 to G5. The fastest eruptions reach Earth in 15 to 18 hours and slower ones take several days, so there is usually time to charge devices and fill the car. A solar storm threatens the grid. NOAA's storm scale lists effects on power systems, spacecraft, pipelines, high-frequency radio, and satellite navigation. It lists no damage to a flashlight, a radio, or a phone in a drawer.
 
 ## EMP: What Is Known and What Is Not
 
@@ -112,7 +112,7 @@ Aim to live for two weeks with no grid power, and with shops, fuel, and tap wate
 
 - **"Every car will stop forever."** In the only public tests, cars that were switched off were unaffected, and most that stalled restarted. Newer cars are untested in public.
 - **"A metal trash can makes a Faraday cage."** Federal guidance says it usually does not give reliable protection.
-- **"A solar storm will fry my phone."** The hazard is to the power grid and to satellites, not to small devices on a shelf.
+- **"A solar storm will fry my phone."** NOAA's storm scale lists hazards to the power grid, satellites, radio signals, and navigation. It lists none to small devices on a shelf.
 - **"EMP needs its own special kit."** It needs the same two weeks of water, food, light, and medicine as an ice storm.
 
 ## Two-Week Outage Checklist
@@ -142,7 +142,7 @@ Aim to live for two weeks with no grid power, and with shops, fuel, and tap wate
 
 2. *A post is spreading online: "NOAA confirms massive solar storm tonight. Grid down for months. Wrap your phone in foil NOW."*
 
-   **Answer:** Check the source. NOAA's Space Weather Prediction Center publishes the real storm level; strong storms are forecast many times in each solar cycle, and none has taken down the US grid for months. Do the useful things: charge devices, fill the tank, check your water and food. Leave the phone unwrapped, since foil only stops it from receiving alerts. See the Verifying Information During Emergencies guide.
+   **Answer:** Check the source. NOAA's Space Weather Prediction Center publishes the real storm level; strong storms are forecast many times in each solar cycle, and none has taken down the US grid for months. Do the useful things: charge devices, fill the tank, check your water and food. Leave the phone unwrapped: NOAA's scale lists no storm damage to phones, and a phone sealed in foil cannot receive alerts. See the Verifying Information During Emergencies guide.
 
 3. *The power has been out for 30 hours in summer. Your father's insulin has been in the dead refrigerator the whole time. The pharmacy is closed and his next dose is due.*
 
@@ -195,12 +195,16 @@ KIT: 2 weeks of water (1 gal per
 - [Ready.gov: Space Weather](https://www.ready.gov/space-weather)
 - [Ready.gov: Build a Kit](https://www.ready.gov/kit)
 - [CDC: What to Do to Protect Yourself During a Power Outage](https://www.cdc.gov/natural-disasters/response/what-to-do-protect-yourself-during-a-power-outage.html)
+- [Government of Canada, Get Prepared: Power Outages (leave one light on)](https://www.canada.ca/en/services/policing/emergencies/preparedness/get-prepared/hazards-emergencies/power-outages/how-prepare.html)
+- [911.gov: FAQ About Calling 911 (texting 911)](https://www.911.gov/calling-911/frequently-asked-questions/)
 - [FDA: Home Use Devices, How to Prepare for and Handle Power Outages (PDF)](https://www.fda.gov/media/80782/download)
 - [US Energy Information Administration: Hurricanes in 2024 Led to the Most Hours Without Power in 10 Years](https://www.eia.gov/todayinenergy/detail.php?id=66744)
 - [NOAA Space Weather Prediction Center: NOAA Space Weather Scales](https://www.spaceweather.gov/noaa-scales-explanation)
 - [NOAA Space Weather Prediction Center: Electric Power Transmission](https://www.spaceweather.gov/impacts/electric-power-transmission)
 - [NOAA Space Weather Prediction Center: Coronal Mass Ejections](https://www.spaceweather.gov/phenomena/coronal-mass-ejections)
-- [NOAA: Severe Geomagnetic Storm Conditions Observed, May 10, 2024](https://www.noaa.gov/node/13665)
+- [NOAA: Strong Geomagnetic Storm Reaches Earth, Continues Through Weekend, May 10, 2024](https://www.noaa.gov/stories/strong-geomagnetic-storm-reaches-earth-continues-through-weekend)
+- [NOAA Space Weather Prediction Center: G5 Conditions Observed!, May 10, 2024](https://www.spaceweather.gov/news/g5-conditions-observed)
+- [NASA: How NASA Tracked the Most Intense Solar Storm in Decades (first G5 since 2003)](https://science.nasa.gov/science-research/heliophysics/how-nasa-tracked-the-most-intense-solar-storm-in-decades/)
 - [US Geological Survey: Space Weather Events of May 10, 2024](https://www.usgs.gov/programs/geomagnetism/science/may-10-2024-magnetic-disturbance)
 - [CISA: Electromagnetic Pulse and Geomagnetic Disturbance](https://www.cisa.gov/topics/risk-management/electromagnetic-pulse-and-geomagnetic-disturbance)
 - [DHS / CISA National Coordinating Center for Communications: EMP Protection and Resilience Guidelines for Critical Infrastructure and Equipment, 2019 (PDF)](https://www.cisa.gov/sites/default/files/publications/19_0307_CISA_EMP-Protection-Resilience-Guidelines.pdf)
@@ -208,6 +212,6 @@ KIT: 2 weeks of water (1 gal per
 
 ---
 
-Last reviewed: November 2026
+Last reviewed: December 2026
 
 *License: CC-BY-SA 4.0*

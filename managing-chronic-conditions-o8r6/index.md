@@ -122,11 +122,13 @@ FDA guidance for insulin in an emergency:
 
 - NORMAL STORAGE: in a refrigerator, about 36 to 46°F (2 to 8°C).
 - NO FRIDGE: insulin in the manufacturer's vial or cartridge, opened or unopened, can be left unrefrigerated at 59 to 86°F (15 to 30°C) for up to 28 days and still work.
+- DILUTED, OR OUT OF ITS ORIGINAL VIAL: insulin that has been diluted or removed from the manufacturer's original vial should be thrown away within two weeks.
+- ONCE-WEEKLY INSULIN (AWIQLI): it comes only as a prefilled pen and has its own limit. Out of the fridge or in use, a pen can be kept at room temperature below 86°F (30°C) for up to 12 weeks in total, opened or unopened. Do not freeze it, and do not use it if it has been frozen.
 - KEEP IT AS COOL AS YOU CAN, away from direct heat and direct sunlight.
 - NEVER FREEZE IT. Do not use insulin that has been frozen. If you use ice, keep the insulin from touching it: wrap it in a towel or put it in a second container.
 - ABOVE 86°F (30°C): it loses strength over time. In an emergency you may still have to use it. Check your blood sugar more often, and replace it as soon as you can.
 - INSULIN PUMPS: discard pump insulin that has been above 98.6°F (37°C).
-- AFTERWARD: once you have a fresh supply, throw away insulin that sat at room temperature or in extreme heat or cold.
+- AFTERWARD: once you have a fresh, properly stored supply, throw away insulin that was exposed to extreme heat or cold. CDC goes further and says to also throw away insulin that was stored at room temperature.
 
 SWITCHING INSULIN: if your usual insulin is not available, FDA publishes emergency guidance on switching between types. It should be done under a doctor's care whenever possible, with close blood sugar checks. Print that page for your kit (see Sources) and ask your doctor now what your own fallback is.
 
@@ -235,7 +237,7 @@ OXYGEN:
 
 - Keep a backup that needs no electricity, normally a large oxygen tank, and know how to switch to it. Show a neighbor.
 - Portable concentrator: keep spare batteries charged and a car charger.
-- DO NOT turn your flow rate down to make a battery or tank last longer. Stay on the prescribed rate and move to backup or to power.
+- DO NOT turn your flow rate down to make a battery or tank last longer without talking to your healthcare provider. Ask them, and your oxygen supplier, now what to do in an outage. Unless they tell you otherwise, stay on the prescribed rate and move to backup or to power.
 - Oxygen makes everything burn faster. Keep flames and heat sources at least 5 feet (1.5 m) away. No candles, no smoking, no gas stove while using it. Use flashlights.
 - Watch tank gauges and call your supplier early. Deliveries are slow after a disaster.
 
@@ -343,7 +345,7 @@ OLDER ADULTS: many medicines means many chances to miss one. A filled weekly pil
 
 2. Your father's oxygen concentrator is on its battery, which lasts about three hours. The utility estimates eight hours. He wants to turn the flow down to make the battery last.
 
-   **Answer:** Do not turn it down. The prescribed flow is the dose. Switch to the backup tank now and call the oxygen supplier. If the backup will not cover the gap, move him somewhere with power, or to a hospital, while there is still time on the clock. Call 911 if he becomes short of breath. No candles near the oxygen.
+   **Answer:** Not on his own. The flow rate is what his doctor prescribed, and the American Lung Association's advice is not to reduce it to stretch a battery or oxygen supply without talking to his healthcare provider. Switch to the backup tank now, and call the oxygen supplier and his provider. If the backup will not cover the gap, move him somewhere with power, or to a hospital, while there is still time on the clock. Call 911 if he becomes short of breath. No candles near the oxygen.
 
 3. You evacuated in a hurry. You have four days of blood pressure and anti-seizure pills, and the roads home will be closed for at least a week. Taking half doses would stretch them to eight days.
 
@@ -364,7 +366,8 @@ INSULIN: fridge 36-46°F. No fridge: OK at
 days. Never freeze. Keep off the ice.
 Hotter than 86°F: still
 use if you must, check sugar more often,
-replace soon.
+replace soon. Diluted or out of its
+original vial: throw away within 2 weeks.
 
 LOW BLOOD SUGAR (under 70): 15-20 g fast
 sugar (4 glucose
@@ -386,10 +389,10 @@ SEIZURE: time it, cushion head, roll on
 side, nothing in the
 mouth. Over 5 minutes -> 911.
 
-OXYGEN: never turn the flow down. Backup
-tank. Flames 5 ft
-away. Leave for power before the backup
-runs out.
+OXYGEN: don't turn the flow down without
+asking your healthcare provider. Backup
+tank. Flames 5 ft away. Leave for power
+before the backup runs out.
 
 DIALYSIS MISSED: fluid 2 cups a day, half
 protein, no salt,
@@ -473,7 +476,7 @@ Backup place with power: ________________________________
 
 ---
 
-Last reviewed: November 2026
+Last reviewed: December 2026
 
 This guide does not replace your own doctor's instructions. Ask your care team to review your emergency plan.
 

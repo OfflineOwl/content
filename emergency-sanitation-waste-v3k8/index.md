@@ -73,7 +73,7 @@ For outages longer than a day or two, this is the system emergency planners in e
 - Line it with a heavy-duty bag. Toilet paper goes in here.
 - After each use, cover the surface completely with about half a cup of dry material.
 - Rest the lid or seat on top, but not airtight: the contents need to dry.
-- **Change the bag when it is half full, no later.** A fuller bag is heavy and tears.
+- **Change the bag when it is half full, no later.** A fuller bag is heavy and hard to tie shut.
 - Wear gloves, tie the bag, put it inside a second bag, and store it in the separate lidded can.
 
 A little urine in the poo bucket is unavoidable. Add more cover material.
@@ -83,7 +83,8 @@ A little urine in the poo bucket is unavoidable. Add more cover material.
 ### Where full bags go
 
 - Store them away from food and water, and secure them from children, pets, flies, and rats.
-- Do **not** put them in household garbage, recycling, or yard waste unless local officials tell you to.
+- Do **not** put them out with household garbage, recycling, or yard waste unless local officials tell you to. This rule is in both the Portland region's Emergency Toilet Guidebook and Oregon State University Extension's guide. Portland's reason: garbage is compacted in the truck, at the transfer station, and at the landfill, so the bags tear and endanger the workers handling it.
+- Advice differs by place. Washington State's health department gives the example of placing used bags "in the garage inside the garbage can for disposal." Follow your own local officials, and until you hear from them, keep the bags stored.
 - Do **not** bury the bags. Plastic keeps the waste from breaking down.
 - Do not burn them.
 - Expect to store them until the authorities announce a collection or drop-off plan. After a major earthquake that could be weeks.
@@ -101,7 +102,7 @@ For a short outage, your own toilet is the easiest dry toilet.
 5. When the inner bag is about half full, tie it, lift it out, and put in a new one.
 6. Store tied bags as described above.
 
-Everything goes into one bag, so it is wetter and heavier than a twin-bucket bag. Change it often.
+Everything goes into one bag, so it is wetter and heavier than a twin-bucket bag. Change it often. These steps are Washington State's health department's, except the fill level: its own instruction is to replace the inner bag once it is full or you feel it needs to be replaced. Half full is the limit the Portland guidebook and Oregon State University Extension set for bucket bags, and this guide applies it here too so the bag stays light enough to lift and tie.
 
 ## Outdoors: Cat Holes and Latrines
 
@@ -145,7 +146,7 @@ These ratios assume regular unscented household bleach labeled 5% to 9% sodium h
 
 ## Garbage, Wash Water, and Pests
 
-- **Keep human waste out of household garbage,** and keep both away from where you live, cook, and store water.
+- **Keep bagged human waste out of the garbage that gets collected** unless local officials say otherwise (see "Where full bags go"), and keep both away from where you live, cook, and store water.
 - **Bag garbage and keep it in lidded containers.** Food scraps draw flies and rats, which carry germs from waste to food.
 - **Wash water** from the handwashing bucket is not clean enough to reuse for washing. Use it to dilute urine.
 - **Do not try to compost human waste for a garden.** Doing it safely takes a managed system and a long time. In an emergency, store it for collection.
@@ -237,6 +238,6 @@ Vomit/diarrhea: 5-25 Tbsp/gal,
 
 ---
 
-Last reviewed: November 2026
+Last reviewed: December 2026
 
 *License: CC-BY-SA 4.0*

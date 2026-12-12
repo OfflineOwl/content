@@ -225,6 +225,8 @@ FUEL
 ## Sources
 
 - [CPSC: What to Know About Generators and Carbon Monoxide](https://www.cpsc.gov/s3fs-public/468-WhattoKnowGenerators_2022.pdf)
+- [CPSC: As Winter Storms Threaten Millions in the U.S., CPSC Issues Safety Tips (December 2025; about 100 generator CO deaths a year)](https://www.cpsc.gov/Newsroom/News-Releases/2026/As-Winter-Storms-Threaten-Millions-in-the-US-CPSC-Issues-Safety-Tips-to-Help-Families-Prevent-Carbon-Monoxide-Poisoning-and-Fires)
+- [CPSC: Non-Fire Carbon Monoxide Deaths Associated with the Use of Consumer Products, 2022 Annual Estimates (May 2026)](https://www.cpsc.gov/content/Non-Fire-Carbon-Monoxide-Deaths-Associated-with-the-Use-of-Consumer-Products-2022-Annual-Estimates)
 - [CPSC: Carbon Monoxide Information Center](https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center)
 - [CDC: Carbon Monoxide Poisoning Basics](https://www.cdc.gov/carbon-monoxide/about/index.html)
 - [Ready.gov: Power Outages](https://www.ready.gov/power-outages)
@@ -236,6 +238,6 @@ FUEL
 
 ---
 
-Last reviewed: November 2026
+Last reviewed: December 2026
 
 *License: CC-BY-SA 4.0*
