@@ -1757,6 +1757,10 @@ body {
 //   whichever comes first. Water from 36 to 79°F cooled equally fast; getting in is what matters.
 //   Without water: ice packs, cold shower, ice sheets and towels, fanning, or a mix. These are
 //   slower than immersion but faster than ice packs at the armpits and groin alone.
+// - Drinks in heat stroke: the sources disagree. CDC's poster and NWS say give nothing to drink.
+//   The 2024 AHA/Red Cross guideline says to give cool liquids if the person is able to swallow,
+//   and MedlinePlus says a beverage to sip if alert, nothing by mouth if vomiting or unconscious.
+//   The tool follows the guideline and MedlinePlus, as the guides do (owner's call, December 2026).
 // - Water at work: 1 cup (8 oz) every 15 to 20 minutes, not more than 6 cups an hour; new workers
 //   no more than 20% of the usual time in the heat on day 1 and 20% more each day (NIOSH).
 // - Fans only below 90°F indoors (CDC, NWS). A parked car can gain almost 20°F in 10 minutes (CDC).
@@ -2091,7 +2095,7 @@ Owl.app({
                 'Move them to shade or a cooler place, and take off outer clothing.',
                 'Cool them fast. Soak their skin and clothes with cool water and fan them. Put cold, wet cloths or ice on the head, neck, armpits and groin.',
                 'A tub of cool or cold water up to the neck cools fastest, but only if you can hold their head above the water. Keep them in for 15 minutes, or until they are awake and thinking clearly if that comes sooner.',
-                'Don’t give anything to drink.',
+                'Give nothing by mouth while they are unconscious or vomiting. If they wake and are able to swallow, they can sip a cool drink.',
                 'Stay with them. If they are breathing, roll them onto their side. If breathing stops, start CPR.',
               ],
               note: 'The First Aid Drills tool practices CPR pace.',
@@ -2106,7 +2110,7 @@ Owl.app({
                 'Move them to shade or a cooler place, and take off outer clothing.',
                 'Cool them fast. Best is a tub of cool or cold water up to the neck, with their head kept out. Keep them in for 15 minutes, or until they are thinking clearly again if that comes sooner. Cool tap water works: getting them in fast matters most.',
                 'No tub? Use a cold shower, or soak their skin and clothes with cool water and fan them. Put cold, wet cloths or ice on the head, neck, armpits and groin. Ice alone is too slow, so use it with the water and fan.',
-                'Don’t give them anything to drink.',
+                'Give a cool drink to sip only if they are able to swallow. Give nothing by mouth if they are vomiting or pass out.',
                 'Stay with them. Heat illness can get worse fast.',
               ],
               note: 'Don’t give aspirin or acetaminophen (Tylenol) to bring the temperature down. They don’t help and may harm.',
@@ -2121,7 +2125,7 @@ Owl.app({
                 'Lay them down in a cool place, and raise their feet about 12 inches (30 cm).',
                 'Loosen their clothes. Put cool, wet cloths on the skin and fan them.',
                 'Once they are fully alert and not vomiting, let them sip water slowly.',
-                'If they become confused, pass out again or have a seizure, treat it as heat stroke: cool them fast and give nothing to drink.',
+                'If they become confused, pass out again or have a seizure, treat it as heat stroke: cool them fast, and give a drink only if they are able to swallow.',
               ],
             },
             'exhaustion-help': {
@@ -2207,7 +2211,7 @@ Owl.app({
         {
           type: 'reference',
           title: 'Tell them apart',
-          lines: 'HEAT STROKE: CALL 911\nConfused, slurring, passed\nout, seizure, or 103°F\n(39.4°C) and up. Skin hot\nand red, dry OR sweaty.\n> Cool fast: neck-deep in\n  cool water, 15 min or\n  until alert. Or wet skin\n  and fan, ice at neck,\n  armpits, groin.\n> Nothing to drink.\n\nHEAT EXHAUSTION\nHeavy sweat; cold, pale,\nclammy skin; weak; dizzy;\nnausea. Thinking clearly.\n> Cool place, loosen\n  clothes, wet cloths,\n  sips of water.\n> Get help: vomiting,\n  worse, or 1 hour.\n\nNot sure which? Call 911\nand cool them.',
+          lines: 'HEAT STROKE: CALL 911\nConfused, slurring, passed\nout, seizure, or 103°F\n(39.4°C) and up. Skin hot\nand red, dry OR sweaty.\n> Cool fast: neck-deep in\n  cool water, 15 min or\n  until alert. Or wet skin\n  and fan, ice at neck,\n  armpits, groin.\n> Cool drink only if able\n  to swallow.\n\nHEAT EXHAUSTION\nHeavy sweat; cold, pale,\nclammy skin; weak; dizzy;\nnausea. Thinking clearly.\n> Cool place, loosen\n  clothes, wet cloths,\n  sips of water.\n> Get help: vomiting,\n  worse, or 1 hour.\n\nNot sure which? Call 911\nand cool them.',
         },
       ],
     },
@@ -2275,9 +2279,9 @@ Owl.app({
             {
               scenario: 'You check on a 78-year-old neighbor in a heat wave. His apartment is stifling. His skin is hot, red and damp with sweat, and he answers you slowly and strangely. He asks for a glass of water.',
               options: [
-                { label: 'Give him water and sit him by the fan', why: 'Confusion means heat stroke. Call 911, cool him fast, and give him nothing to drink.' },
+                { label: 'Give him water and sit him by the fan', why: 'Confusion means heat stroke, and water and a fan won’t treat it. Call 911 and cool him fast. He can sip cool water if he is able to swallow.' },
                 { label: 'He’s sweating, so it’s heat exhaustion', why: 'Sweating does not rule out heat stroke. The skin can be dry or damp. Confusion is the sign to act on.' },
-                { label: 'Call 911 and cool him fast', correct: true, why: 'Confusion in the heat is heat stroke. Cool him with cold water or wet cloths while you wait, and give nothing to drink.' },
+                { label: 'Call 911 and cool him fast', correct: true, why: 'Confusion in the heat is heat stroke. Cool him with cold water or wet cloths while you wait. He can sip cool water only if he is able to swallow.' },
               ],
             },
             {
