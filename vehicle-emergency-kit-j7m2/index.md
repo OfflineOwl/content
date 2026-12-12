@@ -58,7 +58,7 @@ A parked car in the sun becomes dangerously hot within minutes. The National Wea
 - **If the air conditioning is gone, don't sit in a closed car in the sun.** Where you can get well off the road, sit in shade near the vehicle, on the side away from traffic. On a fast road with nowhere safe to stand, stay belted in with the windows open and call for help.
 - **Drink water regularly** and wet your skin and clothes.
 - **Heat exhaustion:** heavy sweating, weakness, cool clammy skin, nausea, dizziness, headache. Move to a cooler spot, loosen clothing, apply cool wet cloths, and sip water.
-- **Heat stroke is a 911 emergency:** confusion, slurred speech, a throbbing headache, body temperature above 103°F (39.4°C), hot red skin that may be dry or damp, or passing out. Cool the person with wet cloths while you wait. Do not give fluids.
+- **Heat stroke is a 911 emergency:** confusion, slurred speech, strange behavior, a seizure, or passing out in the heat, with a very hot body and skin that may be dry or soaked with sweat. Move the person into shade, take off extra clothing, and cool them fast while you wait. Cool or cold water from the neck down for 15 minutes, or until they make sense again if that's sooner, works best. If you can't do that, wet their skin and clothes, fan them, and use any ice or cold packs you have. Give a cool drink to sip only if they're able to swallow, and nothing by mouth if they're vomiting or unconscious.
 
 ## Floods and evacuations
 
@@ -224,6 +224,9 @@ the dead car. Remove in reverse.
 - [National Weather Service: Turn Around Don't Drown](https://www.weather.gov/safety/flood-turn-around-dont-drown)
 - [National Weather Service: Heat Cramps, Exhaustion, Stroke](https://www.weather.gov/safety/heat-illness)
 - [National Weather Service: Heat, Children and Pets in Vehicles](https://www.weather.gov/safety/heat-children-pets)
+- [American Heart Association and American Red Cross: 2024 Guidelines for First Aid (heat stroke)](https://cpr.heart.org/en/resuscitation-science/2024-first-aid-guidelines)
+- [CDC NIOSH: Heat-Related Illnesses](https://www.cdc.gov/niosh/heat-stress/about/illnesses.html)
+- [MedlinePlus: Heat Emergencies](https://medlineplus.gov/ency/article/000056.htm)
 - [CDC: Stay Safe During and After a Winter Storm](https://www.cdc.gov/winter-weather/safety/stay-safe-during-after-a-winter-storm-safety.html)
 - [NHTSA: Winter Driving Tips (PDF copy hosted by NYC DCAS)](https://www.nyc.gov/assets/dcas/downloads/pdf/fleet/NHTSA_winter_driving_tips.pdf)
 - [Connecticut DOT: Stay in Your Vehicle in Highway Emergencies](https://portal.ct.gov/dot/ctdot-press-releases/2025/ctdot-urges-motorists-to-stay-in-their-vehicles-in-highway-emergencies?language=en_US)

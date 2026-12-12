@@ -58,7 +58,7 @@ Women, older adults, and people with diabetes are more likely to have the less t
 - **Possible sepsis:** an infection plus confusion, shortness of breath, a high heart rate or weak pulse, fever with shivering or feeling very cold, extreme pain, or clammy, sweaty skin.
 - **Possible meningitis:** sudden fever with a headache and stiff neck, especially with sensitivity to light or confusion. Babies may instead feed poorly, be very irritable, or have a bulging soft spot.
 - **Any fever in a baby under 3 months:** 100.4°F (38°C) or higher.
-- **Heat stroke:** body temperature 103°F (39.4°C) or higher, hot, red, dry or damp skin, a fast strong pulse, confusion, or passing out. Move them somewhere cooler and cool them with cool cloths or a cool bath while you wait. Don't give them anything to drink.
+- **Heat stroke:** confusion, slurred speech, strange behavior, a seizure, or passing out in someone who's been in the heat. Their body is very hot, and their skin can be dry or soaked with sweat. Move them out of the heat, take off extra clothing, and start cooling them right away while you wait: put their body, from the neck down, in cool or cold water for 15 minutes, or until they make sense again if that's sooner. If you can't, use a cold shower, ice packs, or cold wet towels and fanning. Give them a cool drink to sip only if they're able to swallow, and nothing by mouth if they're vomiting or unconscious.
 - **Hypothermia:** confusion, slurred speech, fumbling hands, memory loss, or drowsiness in the cold (in babies: bright red, cold skin and very low energy). A body temperature below 95°F (35°C) is an emergency.
 - **Suspected carbon monoxide poisoning:** headache, dizziness, weakness, upset stomach, vomiting, chest pain, or confusion, especially in several people sharing a space with a generator, grill, heater, or car running. Get everyone outside into fresh air first, then call.
 - **Pregnancy or recent birth (up to a year after):** heavy bleeding (soaking a pad in an hour or less), a severe headache that won't go away, vision changes, chest pain or a racing heart, trouble breathing, fainting, severe belly pain, a seizure, or thoughts of harming herself or the baby.
@@ -299,13 +299,14 @@ WHEN IN DOUBT, SEEK HELP
 - [CDC: Signs and Symptoms of Stroke (BE FAST)](https://www.cdc.gov/stroke/signs-symptoms/index.html)
 - [American Heart Association: Warning Signs of a Heart Attack](https://www.heart.org/en/health-topics/heart-attack/warning-signs-of-a-heart-attack)
 - [CDC: About Heart Attack](https://www.cdc.gov/heart-disease/about/heart-attack.html)
-- [2024 AHA and American Red Cross Guidelines for First Aid (aspirin, anaphylaxis, seizures, burns, shock)](https://www.ahajournals.org/doi/10.1161/CIR.0000000000001281)
+- [2024 AHA and American Red Cross Guidelines for First Aid (aspirin, anaphylaxis, seizures, burns, shock, heat stroke)](https://cpr.heart.org/en/resuscitation-science/2024-first-aid-guidelines)
 - [American Red Cross: Heart Attack](https://www.redcross.org/take-a-class/resources/learn-first-aid/heart-attack)
 - [American Red Cross: Burns](https://www.redcross.org/take-a-class/resources/learn-first-aid/burns)
 - [CDC: First Aid for Seizures](https://www.cdc.gov/epilepsy/first-aid-for-seizures/index.html)
 - [CDC: About Sepsis](https://www.cdc.gov/sepsis/about/index.html)
 - [CDC: Bacterial Meningitis](https://www.cdc.gov/meningitis/bacterial.html)
-- [CDC: Symptoms of Heat-Related Illnesses](https://www.cdc.gov/extreme-heat/signs-symptoms/index.html)
+- [CDC NIOSH: Heat-Related Illnesses](https://www.cdc.gov/niosh/heat-stress/about/illnesses.html)
+- [MedlinePlus: Heat Emergencies](https://medlineplus.gov/ency/article/000056.htm)
 - [CDC: Preventing Hypothermia](https://www.cdc.gov/winter-weather/prevention/index.html)
 - [CDC: What to Do to Protect Yourself During a Power Outage (carbon monoxide)](https://www.cdc.gov/natural-disasters/response/what-to-do-protect-yourself-during-a-power-outage.html)
 - [CDC: Urgent Maternal Warning Signs (Hear Her)](https://www.cdc.gov/hearher/maternal-warning-signs/index.html)

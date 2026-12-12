@@ -10,7 +10,7 @@
 2. **Move them somewhere cooler**, such as shade or an air-conditioned room, and remove extra clothing.
 3. **Cool them immediately, while you wait for help.** The fastest way is to put their body, from the neck down, in cool or cold water (a tub, kiddie pool, or tarp filled with water) for 15 minutes, or until they're alert again if that comes sooner. Support their head above the water and stay with them.
 4. **If you can't immerse them,** use a cold shower or hose, soak sheets or towels in ice water and cover them, or wet their skin and fan them. Add ice packs to the neck, armpits, and groin.
-5. **Don't give them anything to drink**, and don't give aspirin or acetaminophen (Tylenol). If they're unconscious but breathing, lay them on their side. If they stop breathing, start CPR.
+5. **Give a cool drink to sip only if they're able to swallow.** Give nothing by mouth if they're vomiting or unconscious, and no aspirin or acetaminophen (Tylenol). If they're unconscious but breathing, lay them on their side. If they stop breathing, start CPR.
 
 ![A person lying back in a tub of water up to the neck, a helper kneeling beside the tub with a hand under the back of their head, and a clock showing fifteen minutes](cool-in-water.svg)
 
@@ -34,7 +34,7 @@
 | **Pulse** | Fast and weak | Fast and strong |
 | **Mind** | Alert, but may feel dizzy, weak, or faint | **Confused, slurred speech, strange behavior, seizures, or unconscious** |
 | **Other signs** | Nausea or vomiting, muscle cramps, tiredness, headache, fainting | Headache, dizziness, nausea |
-| **What to do** | Cool down, sip water, rest. Get help if vomiting, worsening, or not better in 1 hour. Passed out: call 911. Higher risk or at work: get medical care now. | Call 911. Cool them fast. Nothing to drink. |
+| **What to do** | Cool down, sip water, rest. Get help if vomiting, worsening, or not better in 1 hour. Passed out: call 911. Higher risk or at work: get medical care now. | Call 911. Cool them fast. A cool drink only if they can swallow. |
 
 **Sweating doesn't rule out heat stroke.** Confusion or other changes in behavior are the key warning sign. When in doubt, treat it as heat stroke.
 
@@ -50,7 +50,7 @@ This guide doesn't replace first aid training or professional medical care.
    - **Best:** whole-body (neck-down) immersion in cool to cold water for 15 minutes, or until they're alert and acting normally again if that comes sooner. This is the 2024 American Heart Association and American Red Cross first aid guideline; OSHA also calls a cold-water or ice bath the best way to cool someone fast. Water anywhere from cold to cool tap temperature works; getting them into water quickly matters most.
    - **If immersion isn't possible:** a cold shower, ice-water-soaked sheets or towels, ice packs, wetting the skin while fanning, or any combination. Ice packs on the armpits and groin alone cool too slowly to rely on by themselves.
 4. **Stay with them** and keep cooling until help arrives.
-5. **Don't give them anything to drink.** Don't give fever medicines such as aspirin or acetaminophen; they won't help and may be harmful.
+5. **Give a cool drink to sip only if they're able to swallow.** The 2024 guideline says to give cool liquids to someone who can swallow. CDC's heat illness poster and the Red Cross heat safety page say to give nothing to drink, so if you're not sure they can swallow safely, give nothing. Never give anything by mouth to someone who is vomiting or unconscious. Don't give fever medicines such as aspirin or acetaminophen; they won't help and may be harmful.
 6. **If they're unconscious and breathing,** roll them onto their side, unless you think they hurt their neck or back in a fall. If their breathing stops, roll them onto their back and start CPR.
 
 ![A person lying on their back seen from above with water drops on the skin, a fan blowing air over them, and ice packs at the neck, both armpits and the groin](cool-without-immersion.svg)
@@ -189,13 +189,13 @@ See the Cooling Strategies in Extreme Heat guide for more ways to cool down with
 
 ## Practice
 
-**10-minute drill:** Rehearse the heat stroke response at home, with nobody ill. Decide where you would cool someone from the neck down: the bathtub, a kiddie pool, or a tarp you could fill with water. Find the towels or sheets you would soak and check whether there is ice in the freezer. Then say the steps out loud in order: call 911, move them somewhere cooler, cool them fast, nothing to drink. Finish by writing down two things: the people you would check on twice a day in a heat wave, with their phone numbers, and the nearest air-conditioned place you could get to, with its opening hours.
+**10-minute drill:** Rehearse the heat stroke response at home, with nobody ill. Decide where you would cool someone from the neck down: the bathtub, a kiddie pool, or a tarp you could fill with water. Find the towels or sheets you would soak and check whether there is ice in the freezer. Then say the steps out loud in order: call 911, move them somewhere cooler, cool them fast, a cool drink only if they can swallow. Finish by writing down two things: the people you would check on twice a day in a heat wave, with their phone numbers, and the nearest air-conditioned place you could get to, with its opening hours.
 
 **What would you do?**
 
 1. *You check on a 78-year-old neighbor during a heat wave. His apartment is stifling. He is sitting by a fan, his skin is hot, red and damp with sweat, and he answers your questions slowly and strangely. He says he is fine and just needs a glass of water.*
 
-   **Answer:** Treat it as heat stroke and call 911. Confusion is the key warning sign, and sweating does not rule heat stroke out. Don't give him the water or anything else to drink, and no aspirin or acetaminophen. Move him somewhere cooler and start cooling right away: neck-down in a tub of cool or cold water if you can manage it safely, otherwise a cold shower, ice-water-soaked sheets or towels, or wet skin and fanning, with ice packs at the neck, armpits and groin. Stay with him until help arrives.
+   **Answer:** Treat it as heat stroke and call 911. Confusion is the key warning sign, and sweating does not rule heat stroke out. Move him somewhere cooler and start cooling right away: neck-down in a tub of cool or cold water if you can manage it safely, otherwise a cold shower, ice-water-soaked sheets or towels, or wet skin and fanning, with ice packs at the neck, armpits and groin. He can sip cool water if he's able to swallow, but don't let it delay the cooling. Give nothing by mouth if he's vomiting or passes out, and no aspirin or acetaminophen. Stay with him until help arrives.
 
 2. *Your partner comes in from mowing the lawn drenched in sweat, pale, clammy, dizzy and queasy, but alert and making sense. An hour later, after resting in a cool room with cool cloths and sips of water, they feel no better and have just vomited.*
 
@@ -216,7 +216,8 @@ dry OR sweaty.
    cold water ~15 min, or cold shower,
    ice-water sheets, wet skin +
    fanning, ice packs
--> Nothing to drink. No aspirin/Tylenol.
+-> Cool drink only if able to swallow.
+   No aspirin/Tylenol.
 -> Unconscious but breathing: on side.
    Not breathing: CPR.
 
@@ -258,7 +259,7 @@ STAY SAFE
 - [OSHA: Heat-Related Illnesses and First Aid](https://www.osha.gov/heat-exposure/illness-first-aid)
 - [MedlinePlus: Heat Emergencies](https://medlineplus.gov/ency/article/000056.htm)
 - [MedlinePlus: Unconsciousness, First Aid](https://medlineplus.gov/ency/article/000022.htm)
-- [American Heart Association and American Red Cross: 2024 Guidelines for First Aid (heat stroke cooling)](https://cpr.heart.org/en/resuscitation-science/2024-first-aid-guidelines)
+- [American Heart Association and American Red Cross: 2024 Guidelines for First Aid (heat stroke cooling and drinks)](https://cpr.heart.org/en/resuscitation-science/2024-first-aid-guidelines)
 - [American Red Cross: Extreme Heat Safety](https://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/extreme-heat-safety.html)
 - [National Weather Service: Heat Watches and Warnings](https://www.weather.gov/safety/heat-ww)
 - [National Weather Service: During a Heat Wave](https://www.weather.gov/safety/heat-during)

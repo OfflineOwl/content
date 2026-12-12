@@ -125,7 +125,7 @@ These signs and first aid steps match the Extreme Heat Survival guide, which has
 1. **Call 911.**
 2. Move them to a cooler place and remove extra clothing.
 3. **Cool them immediately.** Best: put their body, neck down, in cool or cold water (a tub or kiddie pool) for 15 minutes, or until they're alert again if that comes sooner, supporting their head. If you can't, use a cold shower or hose, ice-water-soaked sheets or towels, wet skin plus fanning, and ice packs on the neck, armpits, and groin.
-4. **Don't give them anything to drink** or any aspirin or acetaminophen.
+4. **Give a cool drink to sip only if they're able to swallow.** Give nothing by mouth if they're vomiting or unconscious, and no aspirin or acetaminophen.
 5. Stay with them. If they're unconscious but breathing, roll them onto their side. If their breathing stops, roll them onto their back and start CPR.
 
 ### Heat Exhaustion
@@ -225,7 +225,8 @@ HEAT STROKE = CALL 911
 Temp 103 F+, confusion, passing out.
 Skin hot, dry OR sweaty.
 Cool fast: neck-down in cool or
-cold water. Nothing to drink.
+cold water. Cool drink only if
+able to swallow.
 
 HEAT EXHAUSTION
 Heavy sweat; cold, clammy skin; weak.
@@ -256,7 +257,7 @@ NEVER leave kids or pets in a car.
 - [OSHA: Heat-Related Illnesses and First Aid](https://www.osha.gov/heat-exposure/illness-first-aid)
 - [MedlinePlus: Heat Emergencies](https://medlineplus.gov/ency/article/000056.htm)
 - [MedlinePlus: Unconsciousness, First Aid](https://medlineplus.gov/ency/article/000022.htm)
-- [American Heart Association and American Red Cross: 2024 Guidelines for First Aid (heat stroke cooling)](https://cpr.heart.org/en/resuscitation-science/2024-first-aid-guidelines)
+- [American Heart Association and American Red Cross: 2024 Guidelines for First Aid (heat stroke cooling and drinks)](https://cpr.heart.org/en/resuscitation-science/2024-first-aid-guidelines)
 - [American Red Cross: Extreme Heat Safety](https://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/extreme-heat-safety.html)
 - [National Weather Service: During a Heat Wave](https://www.weather.gov/safety/heat-during)
 - [National Weather Service: Understanding Heat Alerts](https://www.weather.gov/safety/heat-ww)
