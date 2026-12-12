@@ -91,6 +91,10 @@ If they **can cough forcefully or speak**, encourage them to keep coughing and s
 3. **5 abdominal thrusts:** stand behind them, wrap your arms around their waist, put a fist just above the belly button (well below the breastbone), grab it with your other hand, and pull sharply inward and upward 5 times. For a small child, kneel behind them.
 4. **Keep alternating** 5 back blows and 5 abdominal thrusts until the object comes out or they become unresponsive.
 
+![Left: a helper giving back blows to a choking person who is leaning forward. Right: the helper standing behind with a fist against the person's belly](choking-back-blows-thrusts.svg)
+
+**1** Back blows: the heel of your hand between the shoulder blades, with the person leaning forward. **2** Abdominal thrusts: your fist just above the belly button, your other hand over it. **3** Pull sharply inward and upward. Five of one, then five of the other.
+
 **Pregnant, or you can't get your arms around them:** alternate 5 back blows with 5 **chest thrusts** instead, with your hands on the center of the breastbone.
 
 **Alone and choking?** Call 911, then give yourself abdominal thrusts with your fist, or press your upper belly hard against the back of a chair or a railing.
@@ -127,6 +131,10 @@ The recovery position keeps the airway open and lets vomit drain out instead of 
 5. Pull on the bent knee to **roll them toward you** onto their side.
 6. **Tilt the head back** slightly to keep the airway open.
 7. **Keep checking breathing.** Start CPR if they stop breathing normally.
+
+![A person lying on their side seen from above: head tilted back with a hand under the cheek, lower arm out in front, top knee bent](recovery-position.svg)
+
+Seen from above. **1** Head tilted back to keep the airway open. **2** The top hand under the cheek. **3** The lower arm out at a right angle. **4** The top knee bent.
 
 If you suspect a spine injury and they're breathing normally, leave them as they are unless they vomit or you have to leave them alone.
 

@@ -64,6 +64,10 @@
 - **Don't put ice directly on a burn.**
 - **Watch for chilling.** Children and anyone with a large burn can get dangerously cold while being cooled. Keep the rest of the body covered and warm, and watch for shivering.
 
+![A burned forearm held under a running tap, a clock showing twenty minutes, and an ice cube crossed out](cool-the-burn.svg)
+
+**1** Cool, clean running water over the burn. **2** For 5 to 20 minutes; 20 is better. **3** No ice on the burn.
+
 **3. Cover the burn**
 - Cover loosely with plastic wrap (laid over the burn, not wrapped tightly around a limb) or a clean, dry, non-stick dressing. Don't use adhesive bandages on the burn.
 - **Don't break blisters.**
@@ -148,6 +152,10 @@ Adhesive wound-closure strips (Steri-Strips, butterfly bandages) can hold a **sm
 3. Add more strips with small gaps between them until the cut is closed.
 4. Cover with a clean bandage.
 
+![A straight cut on a forearm held closed by five strips laid across it with small gaps between them](closure-strips.svg)
+
+**1** The first strip goes across the middle of the cut. **2** Push the edges together as you press each strip down. **3** Leave small gaps between the strips.
+
 **Don't use strips** on a dirty wound, a bite, a puncture, or a deep or gaping wound. Get those seen.
 
 ### Watch for infection
@@ -203,6 +211,10 @@ You often can't tell a fracture from a bad sprain without an X-ray. **When in do
 2. Secure it above and below the injury.
 3. Support the arm in a sling with the hand slightly higher than the elbow.
 
+![A forearm resting on a padded board that runs from the elbow past the wrist, tied on either side of the break](forearm-splint.svg)
+
+**1** The break. **2** A rigid, padded support from the elbow to past the wrist. **3** Ties above and below the break, never over it.
+
 **Lower leg:**
 1. Place padding between the legs.
 2. Put rigid padded supports on both sides of the injured leg, from above the knee to below the ankle, or tie the injured leg to the good leg.
@@ -229,6 +241,10 @@ After splinting, check beyond the injury (fingers or toes):
 1. Use a triangular bandage, or improvise with a shirt, scarf, or jacket.
 2. Place it under the forearm with the point at the elbow.
 3. Tie the ends behind the neck (pad the knot), with the hand slightly higher than the elbow.
+
+![A person from the front with one forearm held across the body in a sling that goes up behind the neck, the hand a little higher than the elbow](arm-sling.svg)
+
+**1** The hand sits slightly higher than the elbow. **2** The ends tie behind the neck, with padding under the knot. **3** The point of the cloth is at the elbow.
 
 **Swathe:**
 1. Wrap a wide bandage or strip of cloth around the body and over the sling.

@@ -13,6 +13,10 @@
 7. **Don't let up.** Keep pressure until help takes over. Don't remove the tourniquet or the first dressing.
 8. **Keep them lying down and warm.**
 
+![Outline of a body showing what stops bleeding where: tourniquets on the arms and legs, packing at the neck, armpits and groin, pressure only on the chest and belly](which-method.svg)
+
+**1** Arm or leg: tourniquet. **2** Neck, armpit, or groin: pack the wound, then press. **3** Chest or belly: press, don't pack; see Special Wounds below.
+
 ### Is it life-threatening?
 
 Treat bleeding as life-threatening if:
@@ -33,6 +37,10 @@ Treat bleeding as life-threatening if:
 3. **Keep steady pressure.** Don't lift it to check; that lets the bleeding restart.
 4. If blood soaks through, **don't remove the first pad.** Press harder; you can add one more pad on top.
 5. **Hold until help takes over.** For a minor wound, hold until the bleeding stops; if it hasn't stopped after 10 minutes of firm pressure, call 911.
+
+![Two hands, one on top of the other, pushing straight down on a pad over a bleeding wound on an arm](direct-pressure.svg)
+
+**1** A clean cloth or gauze over the wound. **2** Both hands pushing straight down, hard, with your arms straight.
 
 Pressure on the wound is what works. **Don't rely on "pressure points" or raising the limb** instead of pressing directly on the wound; there's little or no evidence they help.
 
@@ -60,6 +68,10 @@ A commercial tourniquet with a windlass (a rod you twist to tighten) works bette
 3. **Twist the windlass until the bleeding stops.** It will hurt, often a lot. That's expected; keep going.
 4. **Lock the windlass** in its clip and secure it so it can't unwind.
 5. **Note the time.** Write it on the tourniquet's label, or on the person's skin with a marker. Tell responders.
+
+![A leg with a wound on the shin and a tourniquet around the leg a few inches above it; a band over the knee is crossed out](tourniquet-placement.svg)
+
+**1** The wound. **2** The tourniquet, 2–3 inches (5–7 cm) above it, on the side nearer the heart. **3** Twist the rod until the bleeding stops, then lock it. Never put it over the knee or elbow.
 
 ### If bleeding doesn't stop
 
@@ -107,6 +119,10 @@ If you don't have a commercial tourniquet and pressure isn't working, an improvi
 3. **Keep feeding it in** and pack it as tightly as you can until the wound is completely full.
 4. **Press hard on top with both hands** and **keep pressing until help arrives.** Hemostatic gauze (QuikClot, Celox) helps blood clot; use it for packing if you have it, and follow the package directions.
 5. If blood soaks through, keep pressing. Don't pull the packing out.
+
+![A deep wound cut through from the side: gauze pushed to the bottom of the wound with a finger, then the wound packed full with two hands pressing on top](wound-packing.svg)
+
+**1** Where the blood is coming from, at the bottom of the wound. **2** Push the gauze down onto that spot and keep feeding it in until the wound is full. **3** Then press hard on top with both hands.
 
 Packing is for wounds of the arms, legs, neck, armpits, and groin. For chest and belly wounds, see below.
 

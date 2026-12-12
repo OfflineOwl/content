@@ -61,17 +61,29 @@ Lay rescuers don't need to check for a pulse.
 2. Put your other hand on top and interlock your fingers.
 3. Lock your elbows and position your shoulders directly over your hands.
 
+![The chest from the front with the breastbone drawn in and its lower half marked](hand-position.svg)
+
+**1** The breastbone. **2** The heel of your hand goes on its lower half, in the center of the chest.
+
 **Technique:**
 - **Depth:** at least **2 inches (5 cm)**, but no more than **2.4 inches (6 cm)**.
 - **Rate:** **100–120 compressions per minute.** "Stayin' Alive" by the Bee Gees is about the right tempo.
 - **Recoil:** let the chest come all the way back up after each push. Don't lean on it.
 - **Interruptions:** keep any pause under 10 seconds.
 
+![A helper kneeling beside a person who is lying on their back, arms straight, hands on the center of the chest](chest-compressions.svg)
+
+**1** Hands on the center of the chest. **2** Elbows locked, shoulders straight above your hands. **3** Push down at least 2 inches (5 cm), then let the chest come all the way back up.
+
 ### Step 4: Open the airway (if giving breaths)
 
 **Head-tilt, chin-lift:**
 1. Put one hand on the forehead and tilt the head back.
 2. Put the fingertips of your other hand under the bony part of the chin and lift.
+
+![A person on their back with the head tilted back, one hand on the forehead and two fingertips under the chin](head-tilt-chin-lift.svg)
+
+**1** One hand on the forehead tilts the head back. **2** Two fingertips under the bony part of the chin lift it. **3** That opens the airway.
 
 **Suspected neck injury** (a fall, a crash, a diving accident): trained rescuers can lift the jaw forward without tilting the head (jaw thrust). If that doesn't open the airway, use head-tilt, chin-lift anyway. An open airway comes first.
 
@@ -123,6 +135,10 @@ An AED checks the heart rhythm and tells you whether a shock is needed. It talks
 5. **If it says to shock,** make sure no one is touching them and press the shock button (some AEDs shock on their own).
 6. **Restart compressions immediately** after the shock, or if no shock is advised. Don't wait for the person to wake up.
 7. The AED will re-check every 2 minutes. Keep the pads on and keep following it.
+
+![A bare chest with two AED pads on it: one high on the person's right side below the collarbone, one low on their left side below the armpit](aed-pads.svg)
+
+**1** Below the right collarbone. **2** On the left side, below the armpit. Right and left are the person's own, as in the pictures printed on the pads.
 
 **Children and infants:** use child pads or a child setting if the AED has them (recommended under 8 years old). If it doesn't, use the adult pads; don't skip the AED. **The pads must not touch each other.** On a small chest, put one pad on the center of the chest and the other on the center of the back.
 
@@ -178,6 +194,10 @@ The 2025 AHA guidelines dropped the old two-finger method. Use either of these:
 1. Wrap both hands around the infant's chest, fingers supporting the back.
 2. Put both thumbs side by side on the same spot.
 3. Press down about 1.5 inches (4 cm), then let the chest come all the way back up.
+
+![A baby on its back seen from above, two hands wrapped around the chest with both thumbs side by side on the breastbone just below the nipple line](infant-compressions.svg)
+
+**1** The line between the nipples. **2** Both thumbs side by side on the breastbone, just below that line.
 
 If you can't wrap your hands around the chest, use the heel of one hand.
 

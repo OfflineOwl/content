@@ -172,6 +172,10 @@ Fever is the body fighting infection. How the child looks and acts matters more 
 4. Give **5 chest thrusts** with the heel of one hand on the center of the breastbone, just below the nipple line.
 5. **Repeat** until the object comes out or the baby becomes unresponsive.
 
+![A baby lying face down along an adult's forearm with the head lower than the chest, while the adult's other hand strikes between the shoulder blades](infant-back-blows.svg)
+
+**1** Face down along your forearm, head lower than the chest, jaw held in your hand. **2** Five firm blows between the shoulder blades with the heel of your other hand.
+
 Never give abdominal thrusts to an infant.
 
 **If the baby becomes unresponsive:**
@@ -283,6 +287,10 @@ See the Treating Burns, Cuts, and Fractures guide.
 - **Compressions:** the heel of one hand on the breastbone just below the nipple line, or two thumbs on the same spot with your hands wrapped around the chest. The old two-finger method is no longer recommended. About 1.5 inches (4 cm) deep (one-third of the chest's depth), 100–120 a minute, full recoil.
 - **Breaths:** head in a neutral position. Cover the mouth **and** nose with your mouth and give small puffs, just enough to make the chest rise.
 - **Ratio:** 30:2 alone, 15:2 with two rescuers.
+
+![A baby on its back seen from above, two hands wrapped around the chest with both thumbs side by side on the breastbone just below the nipple line](infant-compressions.svg)
+
+**1** The line between the nipples. **2** Both thumbs side by side on the breastbone, just below that line.
 
 See the CPR & Rescue Breathing guide for full steps.
 
